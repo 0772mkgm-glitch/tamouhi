@@ -115,7 +115,7 @@ html,body{height:100%;margin:0;background:#0b0b0d}
 .hrl{display:flex;align-items:center;gap:7px;font-size:13px;text-align:right}
 .hrl i{width:11px;height:11px;border-radius:50%;flex:0 0 auto}
 .hrs{display:flex;align-items:center;gap:5px;direction:ltr}
-.hrs input{width:52px;box-sizing:border-box;font:inherit;font-size:1.05rem;font-weight:700;text-align:center;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:6px 2px}
+.hrs input{width:62px;box-sizing:border-box;font:inherit;font-size:1.05rem;font-weight:700;text-align:center;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:6px 2px}
 .hrs em{font-style:normal;font-size:12px;opacity:.7}
 .hrs button:focus-visible,.hrs input:focus-visible,.hrn button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .hrbar{direction:ltr;display:flex;height:14px;border-radius:7px;background:rgba(255,255,255,.15);overflow:hidden;margin-top:16px}
@@ -127,7 +127,7 @@ html,body{height:100%;margin:0;background:#0b0b0d}
 .dll li.hrh b{flex:0 0 44px}
 .dll li.hrh em{font-style:normal;margin:0 2px}
 .hrm .cw,.dll .cw{color:#60a5fa}.hrm .cg{color:#4ade80}.hrm .cx{color:#ff6b6b}.hrm b{font-weight:700}
-.hrst{font-size:11.5px;opacity:.65;margin-top:8px}
+.hrgap{font-size:15px;line-height:1.9;margin:12px 0 8px}.hrgap b{color:#fbbf24}.hrst{font-size:11.5px;opacity:.65;margin-top:8px}
 .dll .cw{color:#60a5fa}.dll .cg{color:#4ade80}.dll .cx{color:#ff6b6b}
 
 .hs{background:#a78bfa}.hf{background:rgba(255,255,255,.4)}
@@ -241,26 +241,28 @@ html,body{height:100%;margin:0;background:#0b0b0d}
 <section class="sv" id="hr" hidden>
 <div class="svl">ساعاتي وأيامي</div>
 <div class="hrst" id="hrSt"></div>
-<div class="hrn"><button type="button" id="hrPrev" aria-label="اليوم السابق">›</button><div class="hrd" id="hrDate"></div><button type="button" id="hrNext" aria-label="اليوم التالي">‹</button></div>
-<div style="text-align:center"><button type="button" class="dlcb" id="hrHol" aria-pressed="false">يوم عطلة</button></div>
-<div class="hrbar" id="hrBar" role="img" aria-label="توزيع ساعات اليوم"></div>
-<div class="hrm" id="hrRem"></div>
-<div class="hrr"><span class="hrl"><i class="hs"></i>وقت النوم</span><div class="hrs"><button type="button" data-c="s" data-s="-0.5" aria-label="أنقص نصف ساعة">−</button><input class="hri" id="hr_s" data-c="s" inputmode="decimal" autocomplete="off" placeholder="0" aria-label="ساعات النوم"><button type="button" data-c="s" data-s="0.5" aria-label="أضف نصف ساعة">+</button><em>س</em></div></div>
-<div class="hrr" id="hrWRow"><span class="hrl"><i class="hw"></i>وقت العمل</span><div class="hrs"><button type="button" data-c="w" data-s="-0.5" aria-label="أنقص نصف ساعة">−</button><input class="hri" id="hr_w" data-c="w" inputmode="decimal" autocomplete="off" placeholder="0" aria-label="ساعات العمل"><button type="button" data-c="w" data-s="0.5" aria-label="أضف نصف ساعة">+</button><em>س</em></div></div>
-<div class="hrr"><span class="hrl"><i class="hf"></i>الوقت الفارغ</span><div class="hrs"><button type="button" data-c="f" data-s="-0.5" aria-label="أنقص نصف ساعة">−</button><input class="hri" id="hr_f" data-c="f" inputmode="decimal" autocomplete="off" placeholder="0" aria-label="ساعات الفراغ"><button type="button" data-c="f" data-s="0.5" aria-label="أضف نصف ساعة">+</button><em>س</em></div></div>
-<div class="hrm" id="hrFr"></div>
-<h2 class="dlh">الوقت المستثمر</h2>
-<input class="mpin" id="invN" type="text" autocomplete="off" placeholder="بشنو استثمرت؟" aria-label="بماذا استثمرت">
+<div class="hrgap" id="hrGap"></div>
+<div class="invc" id="hrTypes">
+<button type="button" class="dlcb" data-y="s" aria-pressed="true">نوم</button>
+<button type="button" class="dlcb" data-y="w" aria-pressed="false">عمل</button>
+<button type="button" class="dlcb" data-y="g" aria-pressed="false">استثمار</button>
+<button type="button" class="dlcb" data-y="r" aria-pressed="false">مهدور</button>
+<button type="button" class="dlcb" data-y="f" aria-pressed="false">فراغ</button>
+</div>
+<input class="mpin" id="hrNm" type="text" autocomplete="off" placeholder="بشنو استثمرت؟" aria-label="بماذا استثمرت" hidden>
 <div class="invc" id="invChips"></div>
-<div class="sved"><input id="invH" inputmode="decimal" autocomplete="off" placeholder="0" aria-label="ساعات الاستثمار"><span>س</span><button type="button" id="invAdd">إضافة</button></div>
-<ul class="dll" id="invList" style="margin-top:8px"></ul>
-<div class="hrr"><span class="hrl"><i class="hx"></i>الوقت المهدور</span><div class="hrs"><button type="button" data-c="r" data-s="-0.5" aria-label="أنقص نصف ساعة">−</button><input class="hri" id="hr_r" data-c="r" inputmode="decimal" autocomplete="off" placeholder="0" aria-label="ساعات الوقت المهدور"><button type="button" data-c="r" data-s="0.5" aria-label="أضف نصف ساعة">+</button><em>س</em></div></div>
+<div class="sved"><input id="hrDur" inputmode="text" autocomplete="off" placeholder="0:00" aria-label="المدة بالساعات والدقائق"><span>س</span><button type="button" id="hrAll">الكل</button><button type="button" id="hrAdd">إضافة</button></div>
 <div class="hrm" id="hrMsg"></div>
+<div class="invc"><button type="button" class="dlcb" id="hrUndo" hidden>تراجع عن آخر إضافة</button><button type="button" class="dlcb" id="hrEd">تعديل وقت آخر تسجيل</button></div>
+<div class="sved" id="hrEdBox" hidden><input class="mpin" type="datetime-local" id="hrUp" style="color-scheme:dark;margin-top:0" aria-label="وقت آخر تسجيل"><button type="button" id="hrUpS">حفظ</button></div>
+<h2 class="dlh">اليوم</h2>
+<div class="hrbar" id="hrBar" role="img" aria-label="توزيع ساعات اليوم"></div>
 <div class="hrm" id="hrRat"></div>
+<ul class="dll" id="hrToday" style="margin-top:6px"></ul>
 <h2 class="dlh">السجل الكامل</h2>
 <div class="hrm" id="hrTot"></div>
 <ul class="dll" id="hrList"></ul>
-<div class="dlnote">كل الأيام تبقى محفوظة في السجل ولا يوجد خيار لحذفها</div>
+<div class="dlnote">الأرقام في السجل: نوم · عمل · استثمار · مهدور (بالساعات والدقائق). كل الأيام تبقى محفوظة ولا يوجد خيار لحذفها</div>
 </section>
 <section class="sv" id="pl" hidden>
 <div class="svl">مخططاتي</div>
@@ -766,7 +768,7 @@ var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة الي
   var hr=document.getElementById('hr'), HRKEY='hours_log', hlog={}, hd=new Date(), hdirty={}, hdb=null, hbase='', hready=false, htm=null, HC=['s','w','f','r'], WD=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
   try{hlog=JSON.parse(localStorage.getItem(HRKEY)||'{}')||{};}catch(_){hlog={};}
   if(typeof hlog!=='object'||Array.isArray(hlog))hlog={};
-  function hr2(n){return Math.round(n*100)/100;}
+  function hr2(n){return Math.round(n*60)/60;}
   function hget(k){
     var o=hlog[k]||{}, gi=[], g=0;
     if(Array.isArray(o.gi)){o.gi.forEach(function(x){var h=+x.h||0;if(h>0){gi.push({n:String(x.n||'استثمار'),h:h});g+=h;}});}
@@ -775,38 +777,58 @@ var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة الي
     return {s:+o.s||0,w:+o.w||0,f:f,g:hr2(g),r:r,h:o.h?1:0,gi:gi,u:+o.u||0};
   }
   function hsave(){try{localStorage.setItem(HRKEY,JSON.stringify(hlog));}catch(_){}}
-  function hnum(s){s=String(s).replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d);}).replace(/[٫,]/g,'.').replace(/[^0-9.]/g,'');var v=parseFloat(s);return isNaN(v)?0:v;}
-  function hf(n){return String(Math.round(n*100)/100);}
+  function hnum(s){s=String(s).replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d);}).replace(/[٫,]/g,'.').replace(/[^0-9.:]/g,'');if(s.indexOf(':')>=0){var q=s.split(':'),hh=parseInt(q[0],10)||0,mm=parseInt((q[1]||'').replace(/[^0-9]/g,''),10)||0;return hh+Math.min(59,mm)/60;}var v=parseFloat(s);return isNaN(v)?0:v;}
+  function hf(n){var m=Math.round(Math.max(0,n)*60),mm=m%60;return Math.floor(m/60)+':'+(mm<10?'0':'')+mm;}
   function hput(k,o){o.u=Date.now();hlog[k]={s:o.s,w:o.w,f:o.f,g:o.g,r:o.r,h:o.h,gi:o.gi,u:o.u};hsave();hdirty[k]=1;hsched();}
   function hmsg(t){var e=document.getElementById('hrMsg');if(e)e.textContent=t||'';}
-  function hset(c,v){
-    var k=dkey(hd),o=hget(k);v=Math.max(0,v);hmsg('');
-    if(c==='w'&&o.h)return 0;
-    if(c==='s'||c==='w'||c==='f'){
-      var room=hr2(24-(o.s+o.w+o.f-o[c]));
-      o[c]=Math.min(v,room);
-      if(c==='f'&&o.f<hr2(o.g+o.r))o.f=hr2(o.g+o.r);
-    }else if(c==='r'){
-      var rr=hr2(o.f-o.g);
-      if(v>rr)hmsg('الوقت المهدور لا يزيد على الفراغ غير المستثمر');
-      o.r=Math.min(v,Math.max(0,rr));
+  var UPK='hours_upto', SGK='hours_segs', segs=[], upto=0, htype='s';
+  var TYN={s:'نوم',w:'عمل',g:'استثمار',r:'مهدور',f:'فراغ'};
+  try{segs=JSON.parse(localStorage.getItem(SGK)||'[]');}catch(_){segs=[];}
+  if(!Array.isArray(segs))segs=[];
+  try{upto=parseInt(localStorage.getItem(UPK),10)||0;}catch(_){}
+  if(!upto){var z0=new Date();z0.setHours(0,0,0,0);upto=z0.getTime();}
+  function upSave(){try{localStorage.setItem(UPK,String(upto));localStorage.setItem(SGK,JSON.stringify(segs.slice(-300)));}catch(_){}}
+  function tlab(ts){var d=new Date(ts),p=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2),r=fmtT(p);if(dkey(d)!==dkey(new Date()))r+=' · '+d.getDate()+'/'+(d.getMonth()+1);return r;}
+  function pieces(t0,t1){
+    var out=[],c=t0;
+    while(c<t1){var d=new Date(c),e=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1).getTime(),n=Math.min(e,t1);out.push({k:dkey(d),h:(n-c)/3600000});c=n;}
+    return out;
+  }
+  function applySeg(ty,nm,k,h,sg){
+    var o=hget(k);
+    if(ty==='s')o.s=hr2(Math.max(0,o.s+sg*h));
+    else if(ty==='w')o.w=hr2(Math.max(0,o.w+sg*h));
+    else{
+      o.f=hr2(Math.max(0,o.f+sg*h));
+      if(ty==='r')o.r=hr2(Math.max(0,o.r+sg*h));
+      if(ty==='g'){
+        var f=-1;o.gi.forEach(function(x,i){if(f<0&&x.n===nm)f=i;});
+        if(sg>0){if(f>=0)o.gi[f].h=hr2(o.gi[f].h+h);else o.gi.push({n:nm,h:hr2(h)});}
+        else if(f>=0){o.gi[f].h=hr2(o.gi[f].h-h);if(o.gi[f].h<=0.001)o.gi.splice(f,1);}
+        o.g=hr2(o.gi.reduce(function(a,x){return a+x.h;},0));
+      }
+      o.f=Math.max(o.f,hr2(o.g+o.r));
     }
-    hput(k,o);return o[c];
-  }
-  function hhol(){var k=dkey(hd),o=hget(k);o.h=o.h?0:1;if(o.h)o.w=0;hput(k,o);}
-  function addInv(){
-    var ni=document.getElementById('invN'),hi=document.getElementById('invH'),h=hnum(hi.value),k=dkey(hd),o=hget(k);
-    if(!(h>0)){hi.focus();return;}
-    var room=hr2(o.f-o.g-o.r);
-    if(room<=0){hmsg('حدّد ساعات الوقت الفارغ أولاً، فالمستثمر والمهدور يُحسبان منه');return;}
-    var cut=h>room;h=Math.min(h,room);
-    o.gi.push({n:ni.value.trim()||'استثمار',h:h});o.g=hr2(o.g+h);
-    hput(k,o);ni.value='';hi.value='';hmsg(cut?('أُضيف '+hf(h)+' س فقط، وهو المتبقي من فراغك'):'');renderHours();
-  }
-  function delInv(i){
-    var k=dkey(hd),o=hget(k);if(!o.gi[i])return;
-    o.gi.splice(i,1);o.g=hr2(o.gi.reduce(function(a,x){return a+x.h;},0));
     hput(k,o);
+  }
+  function addSeg(){
+    var hi=document.getElementById('hrDur'),ni=document.getElementById('hrNm');
+    var gapM=Math.max(0,Math.floor((Date.now()-upto)/60000)),m=Math.round(hnum(hi.value)*60);
+    if(gapM<1){hmsg('لا يوجد وقت غير مسجّل حالياً');return;}
+    if(!(m>0)){hi.focus();return;}
+    var cut=m>gapM;if(cut)m=gapM;
+    var t0=upto,t1=t0+m*60000,nm=(htype==='g')?(ni.value.trim()||'استثمار'):'';
+    var ps=pieces(t0,t1);
+    ps.forEach(function(p){applySeg(htype,nm,p.k,p.h,1);});
+    segs.push({t0:t0,t1:t1,y:htype,n:nm,p:ps});upto=t1;upSave();
+    hi.value='';ni.value='';
+    hmsg(cut?('أُضيف '+hf(m/60)+' س فقط، وهو كل الوقت غير المسجّل'):'');
+    renderHours();
+  }
+  function undoSeg(){
+    var sg=segs.pop();if(!sg)return;
+    sg.p.forEach(function(p){applySeg(sg.y,sg.n,p.k,p.h,-1);});
+    upto=sg.t0;upSave();hmsg('');
   }
   function hbar(o){
     var fr=Math.max(0,hr2(o.f-o.g-o.r)),h='';
@@ -814,27 +836,23 @@ var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة الي
     return h;
   }
   function renderHours(){
-    var k=dkey(hd),o=hget(k),now=new Date(),tk=dkey(now),y=new Date(now);y.setDate(y.getDate()-1);
-    var lbl=(k===tk)?'اليوم':(k===dkey(y)?'أمس':WD[hd.getDay()]);
-    document.getElementById('hrDate').textContent=lbl+' · '+hd.getDate()+'/'+(hd.getMonth()+1)+'/'+hd.getFullYear();
-    document.getElementById('hrNext').disabled=(k>=tk);
-    document.getElementById('hrHol').setAttribute('aria-pressed',o.h?'true':'false');
-    document.getElementById('hrWRow').hidden=!!o.h;
-    HC.forEach(function(c){var i=document.getElementById('hr_'+c);if(document.activeElement!==i)i.value=o[c]?hf(o[c]):'';});
-    document.getElementById('hrBar').innerHTML=hbar(o);
-    var base=hr2(o.s+o.w+o.f),rem=hr2(24-base);
-    document.getElementById('hrRem').textContent=base===0?(o.h?'يوم عطلة: وزّع النوم والفراغ':'وزّع ساعات يومك الـ24'):(rem>0?('غير موزّع: '+hf(rem)+' ساعة'):'اكتملت الـ24 ساعة');
-    var free=hr2(o.f-o.g-o.r);
-    document.getElementById('hrFr').innerHTML=o.f>0?('المتبقي من فراغك: <b>'+hf(Math.max(0,free))+'</b> س'):'';
-    var ih='';
-    o.gi.forEach(function(x,i){ih+='<li><b>'+esc(x.n)+'</b><span class="cg" style="direction:rtl">'+hf(x.h)+' س</span><button type="button" class="mpx" data-gi="'+i+'" aria-label="حذف">×</button></li>';});
-    document.getElementById('invList').innerHTML=ih||'<li>لا يوجد استثمار مسجّل لهذا اليوم</li>';
+    var now=Date.now(),gapM=Math.max(0,Math.floor((now-upto)/60000));
+    document.getElementById('hrGap').innerHTML=gapM>=1?('ماذا فعلت من <b>'+tlab(upto)+'</b> إلى <b>'+tlab(now)+'</b>؟ <span class="cx">('+hf(gapM/60)+' س لم تُسجَّل)</span>'):'<span class="cg">كل وقتك مسجّل لحد الآن ✓</span>';
+    Array.prototype.forEach.call(document.querySelectorAll('#hrTypes button'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-y')===htype?'true':'false');});
+    document.getElementById('hrNm').hidden=(htype!=='g');
     var ch='',pn=planNames();
-    pn.slice(0,6).forEach(function(t,i){ch+='<button type="button" class="dlcb" data-p="'+i+'">'+esc(t)+'</button>';});
+    if(htype==='g')pn.slice(0,6).forEach(function(t,i){ch+='<button type="button" class="dlcb" data-p="'+i+'">'+esc(t)+'</button>';});
     document.getElementById('invChips').innerHTML=ch;
-    document.getElementById('hrRat').textContent=o.f>0?('من وقت فراغك: '+Math.round(o.g/o.f*100)+'% مستثمر · '+Math.round(o.r/o.f*100)+'% مهدور'):'';
+    document.getElementById('hrUndo').hidden=!segs.length;
+    var tk=dkey(new Date()),o=hget(tk);
+    document.getElementById('hrBar').innerHTML=hbar(o);
+    document.getElementById('hrRat').innerHTML='<span class="hrl" style="display:inline-flex;margin-inline-end:10px"><i class="hs"></i>نوم '+hf(o.s)+'</span><span class="hrl" style="display:inline-flex;margin-inline-end:10px"><i class="hw"></i>عمل '+hf(o.w)+'</span><span class="hrl" style="display:inline-flex;margin-inline-end:10px"><i class="hg"></i>استثمار '+hf(o.g)+'</span><span class="hrl" style="display:inline-flex"><i class="hx"></i>مهدور '+hf(o.r)+'</span>';
+    var sd=new Date();sd.setHours(0,0,0,0);var s0=sd.getTime(),th='';
+    for(var q=segs.length-1;q>=0;q--){var sg=segs[q];if(sg.t1<=s0)break;
+      th+='<li><b>'+TYN[sg.y]+(sg.n&&sg.n!=='استثمار'?' · '+esc(sg.n):'')+'<small dir="ltr">'+tlab(sg.t0)+' → '+tlab(sg.t1)+'</small></b><span style="direction:rtl">'+hf((sg.t1-sg.t0)/3600000)+' س</span></li>';}
+    document.getElementById('hrToday').innerHTML=th||'<li>لا توجد إضافات اليوم بعد</li>';
     var ks=Object.keys(hlog).filter(function(q){var t=hget(q);return /^\d{4}-\d{2}-\d{2}$/.test(q)&&t.s+t.w+t.f>0;}).sort().reverse(),h='',T={s:0,w:0,g:0,r:0};
-    ks.forEach(function(q){var t=hget(q),a=q.split('-');T.s+=t.s;T.w+=t.w;T.g+=t.g;T.r+=t.r;h+='<li class="hrh" data-k="'+q+'"><b>'+(+a[2])+'/'+(+a[1])+'</b><div class="hrbar mini">'+hbar(t)+'</div><span><em class="cs">'+hf(t.s)+'</em><em class="cw">'+hf(t.w)+'</em><em class="cg">'+hf(t.g)+'</em><em class="cx">'+hf(t.r)+'</em></span></li>';});
+    ks.forEach(function(q){var t=hget(q),a=q.split('-');T.s+=t.s;T.w+=t.w;T.g+=t.g;T.r+=t.r;h+='<li class="hrh"><b>'+(+a[2])+'/'+(+a[1])+'</b><div class="hrbar mini">'+hbar(t)+'</div><span><em class="cs">'+hf(t.s)+'</em><em class="cw">'+hf(t.w)+'</em><em class="cg">'+hf(t.g)+'</em><em class="cx">'+hf(t.r)+'</em></span></li>';});
     document.getElementById('hrList').innerHTML=h||'<li>لا توجد أيام مسجّلة بعد</li>';
     document.getElementById('hrTot').innerHTML=ks.length?('<b>'+ks.length+'</b> يوم مسجّل · نوم <span class="cs">'+hf(T.s)+'</span> · عمل <span class="cw">'+hf(T.w)+'</span> · مستثمر <span class="cg">'+hf(T.g)+'</span> · مهدور <span class="cx">'+hf(T.r)+'</span> ساعة'):'';
   }
@@ -886,29 +904,30 @@ var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة الي
   })();
   hr.addEventListener('click',function(e){
     e.stopPropagation();
-    var t=e.target.closest?e.target.closest('button,li.hrh'):null;if(!t)return;
-    if(t.id==='hrPrev'){hd.setDate(hd.getDate()-1);hmsg('');renderHours();return;}
-    if(t.id==='hrNext'){hd.setDate(hd.getDate()+1);hmsg('');renderHours();return;}
-    if(t.id==='hrHol'){hhol();renderHours();return;}
-    if(t.id==='invAdd'){addInv();return;}
-    var gi=t.getAttribute('data-gi');if(gi!==null){delInv(+gi);renderHours();return;}
-    var pc=t.getAttribute('data-p');if(pc!==null){document.getElementById('invN').value=planNames()[+pc]||'';document.getElementById('invH').focus();return;}
-    if(t.getAttribute('data-s')){var c=t.getAttribute('data-c'),o=hget(dkey(hd));hset(c,Math.max(0,o[c]+parseFloat(t.getAttribute('data-s'))));renderHours();return;}
-    var q=t.getAttribute('data-k');if(q){var a=q.split('-');hd=new Date(+a[0],+a[1]-1,+a[2]);hmsg('');renderHours();}
-  });
-  hr.addEventListener('input',function(e){
-    var i=e.target;if(!i.classList||!i.classList.contains('hri'))return;
-    hset(i.getAttribute('data-c'),hnum(i.value));renderHours();
-  });
-  hr.addEventListener('change',function(e){
-    var i=e.target;if(!i.classList||!i.classList.contains('hri'))return;
-    var c=i.getAttribute('data-c'),v=hset(c,hnum(i.value));i.value=v?hf(v):'';renderHours();
+    var t=e.target.closest?e.target.closest('button'):null;if(!t)return;
+    var y=t.getAttribute('data-y');if(y){htype=y;hmsg('');renderHours();return;}
+    var pc=t.getAttribute('data-p');if(pc!==null){document.getElementById('hrNm').value=planNames()[+pc]||'';document.getElementById('hrDur').focus();return;}
+    if(t.id==='hrAdd'){addSeg();return;}
+    if(t.id==='hrAll'){var m=Math.max(0,Math.floor((Date.now()-upto)/60000));document.getElementById('hrDur').value=m?hf(m/60):'';return;}
+    if(t.id==='hrUndo'){undoSeg();renderHours();return;}
+    if(t.id==='hrEd'){
+      var bx=document.getElementById('hrEdBox');bx.hidden=!bx.hidden;
+      if(!bx.hidden){var d=new Date(upto),pz=function(n){return ('0'+n).slice(-2);};document.getElementById('hrUp').value=d.getFullYear()+'-'+pz(d.getMonth()+1)+'-'+pz(d.getDate())+'T'+pz(d.getHours())+':'+pz(d.getMinutes());}
+      return;
+    }
+    if(t.id==='hrUpS'){
+      var v=new Date(document.getElementById('hrUp').value).getTime();
+      if(!isNaN(v)&&v<=Date.now()){upto=v;upSave();document.getElementById('hrEdBox').hidden=true;hmsg('');renderHours();}
+      else hmsg('اختر وقتاً صحيحاً لا يتجاوز الآن');
+    }
   });
   hr.addEventListener('keydown',function(e){
     if(e.key!=='Enter')return;
-    if(e.target.id==='invN'){document.getElementById('invH').focus();}
-    else if(e.target.id==='invH'){addInv();}
+    if(e.target.id==='hrNm'){document.getElementById('hrDur').focus();}
+    else if(e.target.id==='hrDur'){addSeg();}
   });
+  setInterval(function(){if(!hr.hidden&&!(document.activeElement&&document.activeElement.tagName==='INPUT'))renderHours();},30000);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden&&!hr.hidden)renderHours();});
   var pl=document.getElementById('pl'), PLK='plans', plans=[];
   try{plans=JSON.parse(localStorage.getItem(PLK)||'[]');}catch(_){plans=[];}
   if(!Array.isArray(plans))plans=[];
