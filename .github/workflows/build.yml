@@ -20,7 +20,7 @@ jobs:
       - name: Prepare web files
         run: |
           mkdir www
-          cp index.html manifest.json sw.js icon-192.png icon-512.png www/
+          cp index.html manifest.json sw.js icon-192.png icon-512.png music.mp3 www/
       - run: npm install
       - run: npx cap add android
       - name: Patch Android project
@@ -44,6 +44,10 @@ jobs:
               st.resize((s,s),Image.LANCZOS).save(R+'drawable-'+d+'/ic_stat_icon.png')
           PY
       - run: npx cap sync android
+      - name: Use fixed signing key
+        run: |
+          mkdir -p ~/.android
+          cp debug.keystore ~/.android/debug.keystore
       - name: Build APK
         working-directory: android
         run: |
