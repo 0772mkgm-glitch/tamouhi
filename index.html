@@ -603,8 +603,13 @@ html,body{height:100%;margin:0;background:#0b0b0d}
   var nEnable=function(){};
   var nTest=function(){};
   if(NATIVE){
+    var CH='tamouhi';
+    var nCh=function(){
+      try{return LN.createChannel({id:CH,name:'تذكيرات طموحي',description:'تذكيراتك اليومية',importance:5,visibility:1,vibration:true,lights:true}).catch(function(){});}catch(_){return Promise.resolve();}
+    };
+    var nErr=function(e){var el=document.getElementById('rmStat');if(el)el.textContent='خطأ: '+((e&&e.message)||e);};
     nsync=function(){
-      LN.getPending().then(function(p){
+      nCh().then(function(){return LN.getPending();}).then(function(p){
         var ids=(p.notifications||[]).map(function(n){return {id:n.id};});
         return ids.length?LN.cancel({notifications:ids}):null;
       }).then(function(){
@@ -612,10 +617,10 @@ html,body{height:100%;margin:0;background:#0b0b0d}
         rems.forEach(function(r){
           if(!r.on)return;
           var q=r.t.split(':');
-          list.push({id:(parseInt(r.id,36)%2000000000)||1,title:'طموحي',body:r.m||'وقت تسجّل يومك',schedule:{on:{hour:+q[0],minute:+q[1]},allowWhileIdle:true}});
+          list.push({id:(parseInt(r.id,36)%2000000000)||1,title:'طموحي',body:r.m||'وقت تسجّل يومك',channelId:CH,schedule:{on:{hour:+q[0],minute:+q[1]},allowWhileIdle:true}});
         });
         return list.length?LN.schedule({notifications:list}):null;
-      }).catch(function(){});
+      }).catch(nErr);
     };
     nEnable=function(){
       LN.requestPermissions().then(function(){
@@ -625,10 +630,20 @@ html,body{height:100%;margin:0;background:#0b0b0d}
       }).then(function(){rmStatus();nsync();}).catch(function(){rmStatus();});
     };
     nTest=function(){
+      var el=document.getElementById('rmStat');
       LN.checkPermissions().then(function(p){
-        if(p.display!=='granted'){document.getElementById('rmStat').textContent='فعّل الإشعارات أولاً';return;}
-        return LN.schedule({notifications:[{id:999999,title:'طموحي',body:'هذا إشعار تجريبي ✓',schedule:{at:new Date(Date.now()+3000),allowWhileIdle:true}}]});
-      }).catch(function(){});
+        if(p.display!=='granted'){el.textContent='فعّل الإشعارات أولاً';return;}
+        var ex=LN.checkExactNotificationSetting?LN.checkExactNotificationSetting():Promise.resolve({exact_alarm:'granted'});
+        return ex.then(function(x){
+          if(x&&x.exact_alarm&&x.exact_alarm!=='granted'){
+            el.textContent='إذن المنبهات الدقيقة غير مفعّل: فعّل «طموحي» بالصفحة اللي راح تنفتح ثم ارجع واضغط التجريبي';
+            return LN.changeExactNotificationSetting?LN.changeExactNotificationSetting():null;
+          }
+          return nCh().then(function(){
+            return LN.schedule({notifications:[{id:999999,title:'طموحي',body:'هذا إشعار تجريبي ✓',channelId:CH,schedule:{at:new Date(Date.now()+15000),allowWhileIdle:true}}]});
+          }).then(function(){el.textContent='انجدول إشعار بعد 15 ثانية ✓ المنبهات الدقيقة: مفعّلة. سكّر التطبيق وانتظر';});
+        });
+      }).catch(nErr);
     };
     var _rs=rmSave;
     rmSave=function(){nsync();return _rs();};
@@ -640,6 +655,7 @@ html,body{height:100%;margin:0;background:#0b0b0d}
         else{el.textContent='الإشعارات غير مفعّلة بعد';b.hidden=false;}
       }).catch(function(){});
     };
+    document.addEventListener('visibilitychange',function(){if(!document.hidden){nsync();rmStatus();}});
     nsync();
   }
   var ambn=document.getElementById('ambn');
