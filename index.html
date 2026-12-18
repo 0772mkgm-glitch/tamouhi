@@ -233,6 +233,7 @@ html,body{height:100%;margin:0;background:#0b0b0d}
 <input class="mpin" id="rmTime" type="time" value="21:00" style="color-scheme:dark" aria-label="وقت التذكير">
 <button type="button" class="lvb" id="rmAdd">إضافة تذكير يومي</button>
 <ul class="dll" id="rmList" style="margin-top:14px"></ul>
+<button type="button" class="dlcb" id="rmAmb" hidden></button>
 <button type="button" class="dlcb" id="rmTest">جرّب إشعار الآن</button>
 <div class="dlnote">التذكير يتكرر كل يوم بنفس الوقت. للأفضل ثبّت التطبيق على الشاشة الرئيسية.</div>
 </section>
@@ -604,6 +605,11 @@ html,body{height:100%;margin:0;background:#0b0b0d}
   var nTest=function(){};
   if(NATIVE){
     var CH='tamouhi';
+var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة اليوم. شنو الخطوة اللي سويتها لحلمك؟", "كل ساعة تضيّعها اليوم هي ساعة تسحبها من مستقبلك. استثمر الباقي من يومك.", "الوقت أغلى شي تملكه، وما ينشرى ولا يرجع. لا تخليه يروح بدون أثر.", "اللي يضيّع وقته اليوم يشتغل بكرة على ندم. سجّل يومك وشوف وين راح وقتك.", "الطموح مو حلم تنتظره، هو عمل تسويه كل يوم ولو بسيط. سوّ شي صغير هسه.", "سنة وراها سنة وانت تقول بكرة. بكرة ما يجي إلا إذا بدأت اليوم.", "الناجحين ما عندهم وقت زيادة، عندهم أولويات. شنو أولويتك اليوم؟", "ضياع الوقت يبدأ بدقايق صغيرة وينتهي بسنين ضايعة. حاسب نفسك قبل لا تنام.", "لو بقيت مثل ما انت اليوم لسنة، هل راح تكون راضي عن نفسك؟ غيّر شي هسه.", "التأجيل أسهل مرة، وأغلى مرة. اللي تأجله اليوم يصير عبء بكرة.", "حلمك يستاهل تعب اليوم، والكسل يوعدك براحة تكلفك أحلامك.", "ساعتين على الموبايل بدون هدف يعني شهر بالسنة ضايع. استعمل وقتك بشي يبنيك.", "الفرق بينك وبين اللي تحسده هو انضباط يومي مو حظ. كمّل طريقك.", "كل يوم يمر بدون إنجاز ما يرجع. لا تخلي يومك يضيع بدون شي تفتخر بيه.", "الطموح بدون خطة أمنية، والخطة بدون تنفيذ وهم. شنو نفّذت اليوم؟", "عواقب تضييع الوقت: فرص تفوتك، وأهداف تتأجل، وعمر يمر وانت بنفس المكان.", "اسأل نفسك: هل هذا اليوم قرّبني من حلمي لو بعّدني عنه؟", "الطموح ينبني بعادات صغيرة مستمرة، مو بحماس يوم وانطفاء أسبوع.", "لا تقارن بدايتك بنهاية غيرك. بس لا تضيّع وقتك وانت تقارن.", "اللي ما يخطط لوقته، غيره يخطط له. خذ قرارك بنفسك.", "التعب اليوم مؤقت، والندم على الوقت الضايع يدوم. اختار تعب يبني.", "كل إنجاز كبير بدأ بيوم عادي قرر صاحبه ما يضيّعه. اليوم هو ذاك اليوم.", "أنت أقرب لحلمك من أمس، بشرط تسوي اليوم شي. شنو هو؟", "الوقت يمر سواء استفدت منه لو لا، فخلّه يمر وانت تتقدم.", "لا تنتظر الظرف المناسب، ابدأ بالمتاح. الوقت المثالي ما يجي.", "عمرك يتقاس بالأيام اللي استثمرتها، مو بالأيام اللي عشتها. استثمر هالليلة.", "الكسل راحة قصيرة وفقر طويل بالإنجاز. غلّب نفسك مرة وحدة اليوم.", "راجع يومك: كم ساعة بنت شي، وكم ساعة راحت؟ تحسين صغير يغيّر الحصيلة.", "أحلامك تنتظرك، بس مو للأبد. ابدأ قبل لا تصير الأعذار أكبر من الطموح.", "آخر النهار فرصتك تعوّض: ساعة تركيز وحدة تنقذ اليوم كله.", "أنت اللي رسمت حلمك، فلا تخلي الوقت الضايع يمسحه. كمّل."];
+    var ambOn=function(){try{return localStorage.getItem('ambOn')!=='0';}catch(_){return true;}};
+    var ambBtn=document.getElementById('rmAmb');
+    var ambLbl=function(){if(ambBtn){ambBtn.hidden=false;ambBtn.textContent='رسالة الطموح اليومية 7 مساءً: '+(ambOn()?'مفعّلة ✓':'متوقفة');}};
+    if(ambBtn){ambLbl();ambBtn.addEventListener('click',function(){try{localStorage.setItem('ambOn',ambOn()?'0':'1');}catch(_){}ambLbl();nsync();});}
     var nCh=function(){
       try{return LN.createChannel({id:CH,name:'تذكيرات طموحي',description:'تذكيراتك اليومية',importance:5,visibility:1,vibration:true,lights:true}).catch(function(){});}catch(_){return Promise.resolve();}
     };
@@ -623,6 +629,14 @@ html,body{height:100%;margin:0;background:#0b0b0d}
             list.push({id:base+d,title:'طموحي',body:r.m||'وقت تسجّل يومك',channelId:CH,schedule:{at:dt,allowWhileIdle:true}});
           }
         });
+        if(ambOn()){
+          for(var d2=0;d2<30;d2++){
+            var t2=new Date();t2.setDate(t2.getDate()+d2);t2.setHours(19,0,0,0);
+            if(t2.getTime()<=now+5000)continue;
+            var m2=AMB[Math.floor(t2.getTime()/86400000)%AMB.length];
+            list.push({id:2100000000+d2,title:'طموحي',body:m2,largeBody:m2,channelId:CH,schedule:{at:t2,allowWhileIdle:true}});
+          }
+        }
         if(!list.length)return null;
         list.sort(function(x,y){return x.schedule.at-y.schedule.at;});
         return LN.schedule({notifications:list}).then(function(){
@@ -824,6 +838,23 @@ html,body{height:100%;margin:0;background:#0b0b0d}
       showPanel(on?Array.prototype.indexOf.call(btns,b):-1);
     });
   });
+})();
+</script>
+<audio id="bgm" src="music.mp3" loop preload="none"></audio>
+<button type="button" id="bgmBtn" aria-label="الموسيقى" style="position:fixed;left:12px;bottom:12px;z-index:9999;width:44px;height:44px;border-radius:50%;border:1px solid #D4A017;background:rgba(11,11,13,.85);color:#D4A017;font-size:20px;line-height:1;padding:0;cursor:pointer">♪</button>
+<script>
+(function(){
+  var a=document.getElementById('bgm'),b=document.getElementById('bgmBtn');
+  var want=true;try{want=localStorage.getItem('bgmOn')!=='0';}catch(_){}
+  function ui(){b.textContent=(want&&!a.paused)?'♪':'🔇';b.style.opacity=want?'1':'.6';}
+  function play(){if(!want)return;var p=a.play();if(p&&p.catch)p.catch(function(){});}
+  function save(){try{localStorage.setItem('bgmOn',want?'1':'0');}catch(_){}}
+  b.addEventListener('click',function(e){e.stopPropagation();want=!want;save();if(want)play();else a.pause();ui();});
+  a.addEventListener('play',ui);a.addEventListener('pause',ui);
+  var first=function(){document.removeEventListener('pointerdown',first,true);play();};
+  document.addEventListener('pointerdown',first,true);
+  document.addEventListener('visibilitychange',function(){if(document.hidden)a.pause();else play();});
+  a.volume=0.6;ui();play();
 })();
 </script>
 </body>
