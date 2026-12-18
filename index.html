@@ -613,13 +613,22 @@ html,body{height:100%;margin:0;background:#0b0b0d}
         var ids=(p.notifications||[]).map(function(n){return {id:n.id};});
         return ids.length?LN.cancel({notifications:ids}):null;
       }).then(function(){
-        var list=[];
-        rems.forEach(function(r){
-          if(!r.on)return;
-          var q=r.t.split(':');
-          list.push({id:(parseInt(r.id,36)%2000000000)||1,title:'طموحي',body:r.m||'وقت تسجّل يومك',channelId:CH,schedule:{on:{hour:+q[0],minute:+q[1]},allowWhileIdle:true}});
+        var list=[],act=rems.filter(function(r){return r.on;}),now=Date.now();
+        var days=Math.max(1,Math.min(30,Math.floor(400/Math.max(1,act.length))));
+        act.forEach(function(r){
+          var q=r.t.split(':'),base=((parseInt(r.id,36)%20000000)||1)*100;
+          for(var d=0;d<days;d++){
+            var dt=new Date();dt.setDate(dt.getDate()+d);dt.setHours(+q[0],+q[1],0,0);
+            if(dt.getTime()<=now+5000)continue;
+            list.push({id:base+d,title:'طموحي',body:r.m||'وقت تسجّل يومك',channelId:CH,schedule:{at:dt,allowWhileIdle:true}});
+          }
         });
-        return list.length?LN.schedule({notifications:list}):null;
+        if(!list.length)return null;
+        list.sort(function(x,y){return x.schedule.at-y.schedule.at;});
+        return LN.schedule({notifications:list}).then(function(){
+          var f=list[0].schedule.at,el=document.getElementById('rmStat');
+          if(el)el.textContent='انجدولت '+list.length+' إشعارات ✓ أقربها: '+fmtT(('0'+f.getHours()).slice(-2)+':'+('0'+f.getMinutes()).slice(-2))+' يوم '+f.getDate()+'/'+(f.getMonth()+1);
+        });
       }).catch(nErr);
     };
     nEnable=function(){
