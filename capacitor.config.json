@@ -1,0 +1,11 @@
+{
+  "appId": "com.hayati.app",
+  "appName": "طموحي",
+  "webDir": "www",
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon",
+      "iconColor": "#D4A017"
+    }
+  }
+}
