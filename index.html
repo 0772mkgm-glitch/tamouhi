@@ -150,6 +150,64 @@ html,body{height:100%;margin:0;background:#0b0b0d}
 .dll li.plc.dn b{text-decoration:line-through;opacity:.5}
 .invc{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:8px}
 .invc .dlcb{margin-top:0}
+
+.zz{}
+.plbar{display:flex;gap:6px;justify-content:center;margin-top:8px}
+.plbar .dlcb{margin-top:0;padding:2px 12px;font-size:11.5px}
+.plf{display:flex;gap:6px;align-items:center;margin-top:8px}
+.plf input{flex:1;min-width:0;font:inherit;font-size:14px;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:7px 8px;text-align:right}
+.plf button{font:inherit;font-size:12.5px;color:#111;background:#fff;border:0;border-radius:10px;padding:7px 12px;cursor:pointer}
+.plf button.x{background:rgba(255,255,255,.14);color:#fff}
+.dll li.plc{display:block;cursor:default;padding:10px 2px}
+.dll li.plc.gl{border:1px solid rgba(251,191,36,.65);background:rgba(251,191,36,.08);border-radius:12px;padding:10px;margin:6px 0}
+.pgl{font-size:11px;color:#fbbf24;margin-bottom:4px}
+.plh{display:flex;align-items:center;gap:6px}
+.plh b{flex:1;font-size:14px;cursor:pointer;line-height:1.5}
+.plh b small{display:block;margin:0}
+.plgb{background:none;border:0;color:rgba(255,255,255,.5);font-size:19px;line-height:1;cursor:pointer;padding:0 4px}
+.plgb.on{color:#fbbf24}
+.plk{font:inherit;font-size:12px;color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:1px 8px;cursor:pointer;white-space:nowrap}
+.plst{display:flex;gap:6px;margin-top:8px}
+.plst button{flex:1;font:inherit;font-size:11.5px;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:6px 2px;cursor:pointer}
+.pltk{margin-top:6px;font-size:14px;color:#4ade80;letter-spacing:3px}
+.pltn{font-size:11px;opacity:.75;margin-top:3px;line-height:1.6}
+.pls{display:flex;align-items:center;gap:7px;padding:5px 0;font-size:13px}
+.pls .plt{flex:1;line-height:1.5}
+.plm{flex:0 0 auto;width:24px;height:24px;border-radius:50%;border:1.5px solid #fff;background:transparent;color:#fff;font-size:13px;line-height:1;cursor:pointer;padding:0}
+.plm.s1{background:#4ade80;border-color:#4ade80;color:#07140b}
+.plm.s2{background:#ff6b6b;border-color:#ff6b6b;color:#1a0808}
+.plm:disabled{cursor:default}
+.plmk{flex:0 0 auto;font-weight:700;font-size:16px;width:20px;text-align:center}
+.plmk.g{color:#4ade80}.plmk.r{color:#ff6b6b}
+.plsb{margin-top:6px;padding-top:4px;border-top:1px dashed rgba(255,255,255,.18)}
+.plhint{font-size:11.5px;opacity:.6;padding:6px 0}
+.dll li small.nt{display:block;margin:2px 0 0;opacity:.75}
+.hrtk{direction:ltr;display:flex;justify-content:space-between;font-size:10px;opacity:.6;margin-top:3px}
+#hrBar{height:18px;margin-top:8px}
+.hun{background:rgba(0,0,0,.5)}.hfu{background:transparent}
+.hrl.z i{background:#fff!important}
+.dll li.hrh{flex-wrap:wrap}
+.hrdt{flex:0 0 100%;margin-top:6px}
+.dll li.hrh .hrdl li b{flex:1 1 auto}
+.dll li.hrh .hrdl li{border-top:1px solid rgba(255,255,255,.1)}
+.hmt td small{display:block;font-size:10.5px;opacity:.6;font-weight:400}
+.hmt td .in{display:inline-block;margin:0 5px;unicode-bidi:isolate;direction:ltr}
+.hmt tr.sh td{border-top:0;padding-top:14px;font-size:11.5px;opacity:.75;text-align:right}
+.bkp{display:flex;gap:6px;justify-content:center;margin-top:12px}
+.bkp .dlcb{margin-top:0;font-size:11px;padding:2px 10px;opacity:.8}
+.dll li.hbc{display:block;padding:10px 2px}
+.hbh{display:flex;align-items:center;gap:8px}
+.hbh b{flex:1;font-size:14px}
+.hbg{display:grid;grid-template-columns:repeat(20,1fr);gap:3px;direction:ltr;margin-top:8px}
+.hbg i{display:block;aspect-ratio:1;border-radius:3px;background:rgba(255,255,255,.15)}
+.hbg i.on{background:#4ade80}
+.hbm{font-size:11.5px;opacity:.75;margin-top:6px}
+.hbb{display:flex;gap:6px;margin-top:8px}
+.hbb button{flex:1;font:inherit;font-size:12px;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:7px 2px;cursor:pointer}
+.hbb button.g{background:#4ade80;border-color:#4ade80;color:#07140b}
+.hbb button.r{background:#ff6b6b;border-color:#ff6b6b;color:#1a0808}
+.hbf{color:#4ade80;font-size:12px}
+.hbd.g{color:#4ade80}.hbd.r{color:#ff6b6b}
 </style>
 </head>
 <body>
@@ -157,19 +215,22 @@ html,body{height:100%;margin:0;background:#0b0b0d}
 <h1 class="title">طموحي</h1>
 <p class="qt" id="qt" aria-live="polite"></p>
 <nav class="bar" aria-label="الأقسام">
-<button type="button" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/><path d="M3 7l12-3v3"/><circle cx="17" cy="14" r="1.2"/></svg>مدخراتي</button>
-<button type="button" aria-pressed="false"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>مصروفاتي وادخاري اليومي</button>
-<button type="button" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>انفاقي الشهري</button>
-<button type="button" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 21C5 16.800 2 13 2 9.300 2 6.500 4.200 4.500 6.800 4.500c1.800 0 3.600 1 5.200 3 1.600-2 3.400-3 5.200-3C19.800 4.500 22 6.500 22 9.300c0 3.700-3 7.500-10 11.700z"/></svg>علاقاتي العاطفية</button>
-<button type="button" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>طموحي</button>
-<button type="button" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 3l2.700 5.600 6.100.9-4.400 4.300 1 6.100L12 17l-5.400 2.900 1-6.100L3.200 9.500l6.100-.9z"/></svg>مهاراتي</button>
-<button type="button" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ساعاتي وأيامي</button>
-<button type="button" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M5 4h11a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2z"/><path d="M9 9h6M9 13h6"/></svg>مخططاتي</button>
-<button type="button" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0 1 12 0v6l2 2H4z"/><path d="M10 21a2 2 0 0 0 4 0"/></svg>تذكيراتي</button>
+<button type="button" aria-pressed="false" data-t="sv"><svg viewBox="0 0 24 24"><path d="M3 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/><path d="M3 7l12-3v3"/><circle cx="17" cy="14" r="1.2"/></svg>مدخراتي</button>
+<button type="button" aria-pressed="false" data-t="dl"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>مصروفاتي وادخاري اليومي</button>
+<button type="button" aria-pressed="false" data-t="hr"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ساعاتي وأيامي</button>
+<button type="button" aria-pressed="false" data-t="pl"><svg viewBox="0 0 24 24"><path d="M5 4h11a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2z"/><path d="M9 9h6M9 13h6"/></svg>مخططاتي</button>
+<button type="button" aria-pressed="false" data-t="hb"><svg viewBox="0 0 24 24"><path d="M12 21v-8"/><path d="M12 13c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M12 16c0-3-2-5-6-5 0 3 2 5 6 5z"/></svg>عاداتي</button>
+<button type="button" aria-pressed="false" data-t="rm"><svg viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0 1 12 0v6l2 2H4z"/><path d="M10 21a2 2 0 0 0 4 0"/></svg>تذكيراتي</button>
+<button type="button" aria-pressed="false" data-t="mp"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>انفاقي الشهري</button>
+<button type="button" aria-pressed="false" data-t="lv"><svg viewBox="0 0 24 24"><path d="M12 21C5 16.800 2 13 2 9.300 2 6.500 4.200 4.500 6.800 4.500c1.800 0 3.600 1 5.200 3 1.600-2 3.400-3 5.200-3C19.800 4.500 22 6.500 22 9.300c0 3.700-3 7.500-10 11.700z"/></svg>علاقاتي العاطفية</button>
+<button type="button" aria-pressed="false" data-t="ambn"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>طموحي</button>
+<button type="button" aria-pressed="false" data-t="sk"><svg viewBox="0 0 24 24"><path d="M12 3l2.700 5.600 6.100.9-4.400 4.300 1 6.100L12 17l-5.400 2.900 1-6.100L3.200 9.500l6.100-.9z"/></svg>مهاراتي</button>
 </nav>
 <section class="sv" id="hm">
 <div class="svl">ملخّصي</div>
 <div id="hmBody"></div>
+<div class="bkp"><button type="button" class="dlcb" data-b="ex">نسخة احتياطية</button><button type="button" class="dlcb" data-b="im">استعادة</button></div>
+<div id="bkBox" hidden><textarea id="bkTx" class="mpin" rows="5" style="direction:ltr;font-size:11px" autocomplete="off" spellcheck="false"></textarea><div class="invc"><button type="button" class="dlcb" data-b="cp">نسخ</button><button type="button" class="dlcb" data-b="ap">تطبيق الاستعادة</button><button type="button" class="dlcb" data-b="cl">إغلاق</button></div><div class="hrm" id="bkMsg"></div></div>
 </section>
 <section class="sv" id="sv" hidden>
 <div class="svl">مدخراتي</div>
@@ -251,27 +312,48 @@ html,body{height:100%;margin:0;background:#0b0b0d}
 </div>
 <input class="mpin" id="hrNm" type="text" autocomplete="off" placeholder="بشنو استثمرت؟" aria-label="بماذا استثمرت" hidden>
 <div class="invc" id="invChips"></div>
+<input class="mpin" id="hrNote" type="text" autocomplete="off" placeholder="ملاحظة (اختياري)" aria-label="ملاحظة">
 <div class="sved"><input id="hrDur" inputmode="text" autocomplete="off" placeholder="0:00" aria-label="المدة بالساعات والدقائق"><span>س</span><button type="button" id="hrAll">الكل</button><button type="button" id="hrAdd">إضافة</button></div>
 <div class="hrm" id="hrMsg"></div>
 <div class="invc"><button type="button" class="dlcb" id="hrUndo" hidden>تراجع عن آخر إضافة</button><button type="button" class="dlcb" id="hrEd">تعديل وقت آخر تسجيل</button></div>
 <div class="sved" id="hrEdBox" hidden><input class="mpin" type="datetime-local" id="hrUp" style="color-scheme:dark;margin-top:0" aria-label="وقت آخر تسجيل"><button type="button" id="hrUpS">حفظ</button></div>
-<h2 class="dlh">اليوم</h2>
-<div class="hrbar" id="hrBar" role="img" aria-label="توزيع ساعات اليوم"></div>
+<h2 class="dlh">شريط اليوم (24 ساعة)</h2>
+<div class="hrbar" id="hrBar" role="img" aria-label="توزيع ساعات اليوم الأربع والعشرين"></div>
+<div class="hrtk"><span>12ص</span><span>6ص</span><span>12م</span><span>6م</span><span>12ص</span></div>
 <div class="hrm" id="hrRat"></div>
 <ul class="dll" id="hrToday" style="margin-top:6px"></ul>
 <h2 class="dlh">السجل الكامل</h2>
 <div class="hrm" id="hrTot"></div>
 <ul class="dll" id="hrList"></ul>
-<div class="dlnote">الأرقام في السجل: نوم · عمل · استثمار · مهدور (بالساعات والدقائق). كل الأيام تبقى محفوظة ولا يوجد خيار لحذفها</div>
+<div class="dlnote">كل يوم يُحفظ شريطه بساعاته الـ24 مع ملاحظاته، واضغط على اليوم لرؤية تفاصيله · الداكن وقت لم يُسجَّل · الأرقام: نوم · عمل · استثمار · مهدور · كل الأيام تبقى محفوظة</div>
 </section>
 <section class="sv" id="pl" hidden>
 <div class="svl">مخططاتي</div>
-<div class="dld">ما أريد فعله بالوقت المستثمر</div>
-<input class="mpin" id="plInp" type="text" autocomplete="off" placeholder="اكتب ما تريد فعله" aria-label="المخطط">
-<button type="button" class="lvb" id="plAdd">حفظ</button>
+<div class="plbar"><button type="button" class="dlcb" data-a="np">+ إضافة</button><button type="button" class="dlcb" id="plEdB" data-a="ed" aria-pressed="false">تعديل</button></div>
+<div class="plf" id="plForm" hidden><input id="plInp" type="text" autocomplete="off" placeholder="اكتب المخطط" aria-label="المخطط"><button type="button" data-a="sv">حفظ</button><button type="button" class="x" data-a="cn">×</button></div>
 <div class="dld" id="plCount" style="margin-top:10px"></div>
 <ul class="dll" id="plList" style="margin-top:8px"></ul>
-<div class="dlnote">اضغط على المخطط لتعليمه كمنجز، وتظهر مخططاتك غير المنجزة كاختصارات داخل ساعاتي وأيامي</div>
+<h2 class="dlh">السجل</h2>
+<ul class="dll" id="plLog"></ul>
+<div class="dlnote">★ يجعل المخطط هدفك الحالي وتظهر كل خطوات عمله · اضغط اسم المخطط لعرض خطواته · «جزئي» يضيف علامة ✓ جديدة ويبقى المخطط مكانه ولا يدخل السجل إلا عند «تم» أو «لم يُنجز» · من «تعديل» تضيف الخطوات (وكل خطوة تقسمها لخطوات أصغر) وتعدّل وتحذف</div>
+</section>
+<section class="sv" id="hb" hidden>
+<div class="svl">عاداتي</div>
+<div class="dld">أربعون يوماً لكل عادة</div>
+<div class="plbar"><button type="button" class="dlcb" data-a="np">+ إضافة</button><button type="button" class="dlcb" id="hbEdB" data-a="ed" aria-pressed="false">تعديل</button></div>
+<div id="hbForm" hidden>
+<input class="mpin" id="hbInp" type="text" autocomplete="off" placeholder="اسم العادة" aria-label="اسم العادة">
+<div class="invc"><button type="button" class="dlcb" data-a="ka" aria-pressed="true">أريد اكتسابها</button><button type="button" class="dlcb" data-a="kq" aria-pressed="false">أريد التخلص منها</button></div>
+<button type="button" class="lvb" data-a="sv">حفظ</button>
+</div>
+<div class="invc"><button type="button" class="dlcb" data-a="d0" aria-pressed="true">تسجيل اليوم</button><button type="button" class="dlcb" data-a="d1" aria-pressed="false">تسجيل أمس</button></div>
+<h2 class="dlh">عادات أريد اكتسابها</h2>
+<ul class="dll" id="hbA"></ul>
+<h2 class="dlh">عادات أريد التخلص منها</h2>
+<ul class="dll" id="hbQ"></ul>
+<h2 class="dlh">المكتملة</h2>
+<ul class="dll" id="hbF"></ul>
+<div class="dlnote">تكتمل العادة بعد 40 يوماً متتالية: عادة تكتسبها = تفعلها كل يوم، وعادة تتخلص منها = لا تفعلها كل يوم. الإخفاق أو نسيان التسجيل ليوم يعيد العدّ من الصفر (يمكنك تسجيل أمس إذا نسيت)</div>
 </section>
 <section class="sv" id="rm" hidden>
 <div class="svl">تذكيراتي</div>
@@ -281,7 +363,6 @@ html,body{height:100%;margin:0;background:#0b0b0d}
 <input class="mpin" id="rmTime" type="time" value="21:00" style="color-scheme:dark" aria-label="وقت التذكير">
 <button type="button" class="lvb" id="rmAdd">إضافة تذكير يومي</button>
 <ul class="dll" id="rmList" style="margin-top:14px"></ul>
-<button type="button" class="dlcb" id="rmAmb" hidden></button>
 <button type="button" class="dlcb" id="rmTest">جرّب إشعار الآن</button>
 <div class="dlnote">التذكير يتكرر كل يوم بنفس الوقت. للأفضل ثبّت التطبيق على الشاشة الرئيسية.</div>
 </section>
@@ -356,7 +437,21 @@ html,body{height:100%;margin:0;background:#0b0b0d}
   function draw(){amt.textContent=val.toLocaleString('en-US')+' IQD';drawChart();}
   function closeEdit(){ebox.hidden=true;amt.hidden=false;}
   function openEdit(){amt.hidden=true;ebox.hidden=false;inp.value=val?String(val):'';inp.focus();inp.select();}
-  function showPanel(i){panel.hidden=(i!==0);dl.hidden=(i!==1);mp.hidden=(i!==2);lv.hidden=(i!==3);ambn.hidden=(i!==4);sk.hidden=(i!==5);hr.hidden=(i!==6);pl.hidden=(i!==7);rm.hidden=(i!==8);if(i===8)renderRems();if(i===7)renderPlans();if(i!==0)closeEdit();if(i===1)renderDaily();if(i===0)drawChart();if(i===2)renderMonthly();if(i===3)renderLoves();if(i===5)renderSkills();if(i===6)renderHours();home=(i<0);qSync();}
+  var PNL=['sv','dl','mp','lv','ambn','sk','hr','pl','rm','hb'];
+  function showPanel(t){
+    PNL.forEach(function(id){var e=document.getElementById(id);if(e)e.hidden=(id!==t);});
+    if(t!=='sv')closeEdit();
+    if(t==='rm')renderRems();
+    if(t==='pl')renderPlans();
+    if(t==='dl')renderDaily();
+    if(t==='sv')drawChart();
+    if(t==='mp')renderMonthly();
+    if(t==='lv')renderLoves();
+    if(t==='sk')renderSkills();
+    if(t==='hr')renderHours();
+    if(t==='hb')renderHabits();
+    home=!t;qSync();
+  }
   function save(){
     var t=inp.value.replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d);}).replace(/[^0-9]/g,'');
     val=parseInt(t,10)||0;
@@ -439,7 +534,7 @@ html,body{height:100%;margin:0;background:#0b0b0d}
     var keys=Object.keys(log).sort().reverse(), h='';
     keys.forEach(function(d){
       var r=log[d];
-      h+='<li><b>'+(d===k?'اليوم، ':'')+dayName(d)+'</b><span class="g">+'+fmt(r.earned)+'</span><span class="r">-'+fmt(r.spent)+'</span></li>';
+      h+='<li><b>'+(d===k?'اليوم، ':'')+dayName(d)+'</b><span class="'+(r.earned>0?'g':'')+'">+'+fmt(r.earned)+'</span><span class="'+(r.spent>0?'r':'')+'">-'+fmt(r.spent)+'</span></li>';
     });
     document.getElementById('dlLog').innerHTML=h||'<li>لا يوجد سجل بعد</li>';
   }
@@ -660,10 +755,11 @@ html,body{height:100%;margin:0;background:#0b0b0d}
   var nTest=function(){};
   if(NATIVE){
     var CH='tamouhi';
-var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة اليوم. شنو الخطوة اللي سويتها لحلمك؟", "كل ساعة تضيّعها اليوم هي ساعة تسحبها من مستقبلك. استثمر الباقي من يومك.", "الوقت أغلى شي تملكه، وما ينشرى ولا يرجع. لا تخليه يروح بدون أثر.", "اللي يضيّع وقته اليوم يشتغل بكرة على ندم. سجّل يومك وشوف وين راح وقتك.", "الطموح مو حلم تنتظره، هو عمل تسويه كل يوم ولو بسيط. سوّ شي صغير هسه.", "سنة وراها سنة وانت تقول بكرة. بكرة ما يجي إلا إذا بدأت اليوم.", "الناجحين ما عندهم وقت زيادة، عندهم أولويات. شنو أولويتك اليوم؟", "ضياع الوقت يبدأ بدقايق صغيرة وينتهي بسنين ضايعة. حاسب نفسك قبل لا تنام.", "لو بقيت مثل ما انت اليوم لسنة، هل راح تكون راضي عن نفسك؟ غيّر شي هسه.", "التأجيل أسهل مرة، وأغلى مرة. اللي تأجله اليوم يصير عبء بكرة.", "حلمك يستاهل تعب اليوم، والكسل يوعدك براحة تكلفك أحلامك.", "ساعتين على الموبايل بدون هدف يعني شهر بالسنة ضايع. استعمل وقتك بشي يبنيك.", "الفرق بينك وبين اللي تحسده هو انضباط يومي مو حظ. كمّل طريقك.", "كل يوم يمر بدون إنجاز ما يرجع. لا تخلي يومك يضيع بدون شي تفتخر بيه.", "الطموح بدون خطة أمنية، والخطة بدون تنفيذ وهم. شنو نفّذت اليوم؟", "عواقب تضييع الوقت: فرص تفوتك، وأهداف تتأجل، وعمر يمر وانت بنفس المكان.", "اسأل نفسك: هل هذا اليوم قرّبني من حلمي لو بعّدني عنه؟", "الطموح ينبني بعادات صغيرة مستمرة، مو بحماس يوم وانطفاء أسبوع.", "لا تقارن بدايتك بنهاية غيرك. بس لا تضيّع وقتك وانت تقارن.", "اللي ما يخطط لوقته، غيره يخطط له. خذ قرارك بنفسك.", "التعب اليوم مؤقت، والندم على الوقت الضايع يدوم. اختار تعب يبني.", "كل إنجاز كبير بدأ بيوم عادي قرر صاحبه ما يضيّعه. اليوم هو ذاك اليوم.", "أنت أقرب لحلمك من أمس، بشرط تسوي اليوم شي. شنو هو؟", "الوقت يمر سواء استفدت منه لو لا، فخلّه يمر وانت تتقدم.", "لا تنتظر الظرف المناسب، ابدأ بالمتاح. الوقت المثالي ما يجي.", "عمرك يتقاس بالأيام اللي استثمرتها، مو بالأيام اللي عشتها. استثمر هالليلة.", "الكسل راحة قصيرة وفقر طويل بالإنجاز. غلّب نفسك مرة وحدة اليوم.", "راجع يومك: كم ساعة بنت شي، وكم ساعة راحت؟ تحسين صغير يغيّر الحصيلة.", "أحلامك تنتظرك، بس مو للأبد. ابدأ قبل لا تصير الأعذار أكبر من الطموح.", "آخر النهار فرصتك تعوّض: ساعة تركيز وحدة تنقذ اليوم كله.", "أنت اللي رسمت حلمك، فلا تخلي الوقت الضايع يمسحه. كمّل."];
-    var ambOn=function(){try{return localStorage.getItem('ambOn')!=='0';}catch(_){return true;}};
+var AMB_M=["صباحٌ جديد وصفحةٌ بيضاء، فاكتب فيها اليوم خطوةً تقرّبك من حلمك.", "لا تبدأ يومك بالهاتف، ابدأه بهدفٍ واضحٍ وخطوةٍ أولى.", "ساعاتك الأولى من الصباح أثمن ما تملك، فلا تُهدرها في ما لا يبنيك.", "من استيقظ بنيّة الإنجاز سبق من استيقظ بنيّة الانتظار.", "الطموح لا يتحقق بالأمنيات، بل بما تفعله قبل أن يستيقظ الكسل.", "اسأل نفسك الآن: ما الشيء الواحد الذي لو أنجزته اليوم لكان يومي ناجحاً؟", "كل صباحٍ فرصةٌ جديدة لتصحيح ما أضعته بالأمس.", "النجاح عادةٌ يومية، وأولى خطواتها أن تنهض بعزيمة.", "لا تؤجّل بدايتك إلى الغد، فالغد لا يأتي إلا لمن بدأ اليوم.", "خطّط ليومك قبل أن يخطّط الآخرون لك، فالوقت إما أن تقوده أو يقودك.", "الكسل صباحاً يُثقل يومك كله، والنشاط صباحاً يخفّفه.", "أحلامك الكبيرة تُبنى بمهامّ صغيرة تُنجَز في وقتها.", "احذر أن تمرّ الساعات الأولى دون أثر، فهي مفتاح بقية اليوم.", "من حفظ وقته في الصباح ربح يومه، ومن ربح يومه ربح عمره.", "اجعل أول ما تفعله اليوم أصعب مهامّك، وسترتاح بقية النهار.", "ما تفعله في أول يومك يرسم صورة نهايته، فاختر ما يبني.", "لا تقارن بدايتك بنهاية غيرك، ولكن لا تُضيّع وقتك في المقارنة.", "العظماء لا ينتظرون الحماس، بل يصنعونه بالبدء.", "كل دقيقة تُهدرها اليوم تُحسب عليك غداً، فاستثمرها بحكمة.", "التعب الذي يبني أهون من الندم الذي يهدم.", "يومك صفحةٌ من كتاب عمرك، فاكتبها بما تفخر بقراءته لاحقاً.", "من لم يعرف وجهته ضاع بين الطرق، فحدّد هدفك قبل أن تبدأ.", "الانضباط هو الجسر بين ما تريد وما تحقق، فاعبره اليوم.", "لا تدع الأعذار تسبقك إلى يومك، فأنت أقدر مما تظن.", "الفرص تحب الساعين المبكّرين، فكن منهم.", "العزيمة التي تملكها الآن قد تفتر بعد ساعات، فاستثمرها فوراً.", "ابدأ بما تستطيع، والباقي يتيسّر مع الاستمرار.", "اليوم قد لا يتكرر، فاجعله يستحق أن يُذكر.", "من أراد القمة صعدها درجةً درجة، ويبدأ بدرجة هذا الصباح.", "أنت تصنع مستقبلك الآن بقراراتك الصغيرة، فأحسن القرار الأول."];
+    var AMB_E=["انقضى معظم يومك، فراجع ماذا أنجزت منه وماذا أضعت.", "من ضيّع وقته اليوم سيعمل غداً على استدراك ما فاته، فاحسب نفسك قبل أن تنام.", "الوقت لا يُشترى ولا يعود، فلا تتركه يمضي دون أثر.", "ما دمتَ حياً فلا يزال في اليوم متّسع لإنجازٍ واحد يُنقذه.", "سنةٌ تتبعها سنة وأنت تقول غداً، والغد لا يأتي إلا لمن بدأ اليوم.", "ساعةٌ واحدة من التركيز الآن قد تعوّض نهاراً كاملاً من التشتّت.", "عاقبة تضييع الوقت فرصٌ تفوتك وأهداف تتأجّل وعمرٌ يمضي في مكانه.", "الطموح بلا تنفيذ وهمٌ جميل، فماذا نفّذتَ اليوم؟", "لو بقيتَ كما أنت اليوم عاماً كاملاً، فهل سترضى عن نفسك؟", "التأجيل أسهل ما يكون وأغلى ما يكون، فما تؤجّله اليوم يتضاعف عليك غداً.", "الفرق بينك وبين من تحسده انضباطٌ يومي لا حظٌّ عابر.", "ساعتان على الهاتف بلا هدف تعني شهراً ضائعاً في السنة، فاستعملها فيما يبنيك.", "كل يومٍ يمرّ بلا إنجاز لا يعود، فلا تجعله يمضي وأنت بلا أثرٍ تفتخر به.", "الخطة بلا تنفيذ وهم، والتنفيذ بلا خطة تخبّط، فاجمع بينهما.", "سجّل يومك الآن وانظر أين ذهب وقتك، فمن حاسب نفسه أصلح حاله.", "التعب اليوم مؤقت، أما حسرة الوقت الضائع فتدوم طويلاً.", "راجع أولوياتك: هل كان يومك قريباً من حلمك أم بعيداً عنه؟", "الطموح ينبني بعاداتٍ صغيرة مستمرة، لا بحماسة يومٍ يعقبها خمول أسبوع.", "من لا يخطّط لوقته يخطّط غيره له، فخذ قرارك بنفسك.", "أمامك ساعاتٌ قليلة قبل أن ينتهي اليوم، فاجعل آخرها أفضلها.", "تأخّرتَ قليلاً لكنك لم تفُت، فابدأ الآن ولا تنتظر الغد.", "الكسل راحةٌ قصيرة تعقبها حسرةٌ طويلة، فتغلّب عليه مرةً واحدة الليلة.", "ما أنجزته اليوم هو رصيدك، وما أهدرته دَينٌ عليك، فأيّهما أكبر؟", "حلمك يستحق أن تتعب من أجله، والوقت الضائع لا يُعوَّض.", "اسأل نفسك بصدق: هل استحقّ هذا اليوم أن يكون من أيام عمرك؟", "كل إنجازٍ عظيم بدأ بيومٍ عادي قرّر صاحبه ألا يُضيّعه.", "لا تنتظر الظرف المثالي، فالمثالي لا يأتي والمتاح هو ما تملك.", "قبل أن تنام اكتب ما أنجزتَه وما ستنجزه غداً، فمن عرف طريقه سلكه.", "الوقت أغلى ما تملك، فإما أن تستثمره وإما أن يستثمره غيرك فيك.", "أنت من رسمتَ حلمك، فلا تدع الوقت الضائع يمحوه، وأكمل الطريق."];
+    var ambOn=function(){return true;};
     var ambBtn=document.getElementById('rmAmb');
-    var ambLbl=function(){if(ambBtn){ambBtn.hidden=false;ambBtn.textContent='رسالة الطموح اليومية 7 مساءً: '+(ambOn()?'مفعّلة ✓':'متوقفة');}};
+    var ambLbl=function(){if(ambBtn){ambBtn.hidden=false;ambBtn.textContent='رسائل الطموح اليومية (6 صباحاً و7 مساءً): '+(ambOn()?'مفعّلة ✓':'متوقفة');}};
     if(ambBtn){ambLbl();ambBtn.addEventListener('click',function(){try{localStorage.setItem('ambOn',ambOn()?'0':'1');}catch(_){}ambLbl();nsync();});}
     var nCh=function(){
       try{return LN.createChannel({id:CH,name:'تذكيرات طموحي',description:'تذكيراتك اليومية',importance:5,visibility:1,vibration:true,lights:true}).catch(function(){});}catch(_){return Promise.resolve();}
@@ -687,9 +783,15 @@ var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة الي
         if(ambOn()){
           for(var d2=0;d2<30;d2++){
             var t2=new Date();t2.setDate(t2.getDate()+d2);t2.setHours(19,0,0,0);
-            if(t2.getTime()<=now+5000)continue;
-            var m2=AMB[Math.floor(t2.getTime()/86400000)%AMB.length];
-            list.push({id:2100000000+d2,title:'طموحي',body:m2,largeBody:m2,channelId:CH,schedule:{at:t2,allowWhileIdle:true}});
+            if(t2.getTime()>now+5000){
+              var m2=AMB_E[Math.floor(t2.getTime()/86400000)%AMB_E.length];
+              list.push({id:2100000000+d2,title:'طموحي',body:m2,largeBody:m2,channelId:CH,schedule:{at:t2,allowWhileIdle:true}});
+            }
+            var t3=new Date();t3.setDate(t3.getDate()+d2);t3.setHours(6,0,0,0);
+            if(t3.getTime()>now+5000){
+              var m3=AMB_M[Math.floor(t3.getTime()/86400000)%AMB_M.length];
+              list.push({id:2100000100+d2,title:'طموحي',body:m3,largeBody:m3,channelId:CH,schedule:{at:t3,allowWhileIdle:true}});
+            }
           }
         }
         if(!list.length)return null;
@@ -774,28 +876,41 @@ var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة الي
     if(Array.isArray(o.gi)){o.gi.forEach(function(x){var h=+x.h||0;if(h>0){gi.push({n:String(x.n||'استثمار'),h:h});g+=h;}});}
     else if(+o.g>0){gi.push({n:'استثمار',h:+o.g});g=+o.g;}
     var r=+o.r||0, f=Math.max(+o.f||0,hr2(g+r));
-    return {s:+o.s||0,w:+o.w||0,f:f,g:hr2(g),r:r,h:o.h?1:0,gi:gi,u:+o.u||0};
+    return {s:+o.s||0,w:+o.w||0,f:f,g:hr2(g),r:r,h:o.h?1:0,gi:gi,sg:Array.isArray(o.sg)?o.sg.slice():[],u:+o.u||0};
   }
   function hsave(){try{localStorage.setItem(HRKEY,JSON.stringify(hlog));}catch(_){}}
   function hnum(s){s=String(s).replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d);}).replace(/[٫,]/g,'.').replace(/[^0-9.:]/g,'');if(s.indexOf(':')>=0){var q=s.split(':'),hh=parseInt(q[0],10)||0,mm=parseInt((q[1]||'').replace(/[^0-9]/g,''),10)||0;return hh+Math.min(59,mm)/60;}var v=parseFloat(s);return isNaN(v)?0:v;}
   function hf(n){var m=Math.round(Math.max(0,n)*60),mm=m%60;return Math.floor(m/60)+':'+(mm<10?'0':'')+mm;}
-  function hput(k,o){o.u=Date.now();hlog[k]={s:o.s,w:o.w,f:o.f,g:o.g,r:o.r,h:o.h,gi:o.gi,u:o.u};hsave();hdirty[k]=1;hsched();}
+  function hput(k,o){o.u=Date.now();hlog[k]={s:o.s,w:o.w,f:o.f,g:o.g,r:o.r,h:o.h,gi:o.gi,sg:o.sg||[],u:o.u};hsave();hdirty[k]=1;hsched();}
   function hmsg(t){var e=document.getElementById('hrMsg');if(e)e.textContent=t||'';}
-  var UPK='hours_upto', SGK='hours_segs', segs=[], upto=0, htype='s';
+  var UPK='hours_upto', SGK='hours_segs', segs=[], upto=0, htype='s', hOpen='';
   var TYN={s:'نوم',w:'عمل',g:'استثمار',r:'مهدور',f:'فراغ'};
   try{segs=JSON.parse(localStorage.getItem(SGK)||'[]');}catch(_){segs=[];}
   if(!Array.isArray(segs))segs=[];
   try{upto=parseInt(localStorage.getItem(UPK),10)||0;}catch(_){}
   if(!upto){var z0=new Date();z0.setHours(0,0,0,0);upto=z0.getTime();}
-  function upSave(){try{localStorage.setItem(UPK,String(upto));localStorage.setItem(SGK,JSON.stringify(segs.slice(-300)));}catch(_){}}
+  function upSave(){try{localStorage.setItem(UPK,String(upto));localStorage.setItem(SGK,JSON.stringify(segs.slice(-5000)));}catch(_){}}
+  (function(){
+    var dn='';try{dn=localStorage.getItem('hours_sg_v');}catch(_){}
+    if(dn==='1')return;
+    segs.forEach(function(sg){pieces(sg.t0,sg.t1).forEach(function(p){
+      var o=hlog[p.k];if(!o)return;
+      var a=o.sg=Array.isArray(o.sg)?o.sg:[];
+      if(!a.some(function(x){return x.y===sg.y&&Math.abs(x.a-p.a)<.02&&Math.abs(x.b-p.b)<.02;}))a.push({a:p.a,b:p.b,y:sg.y,n:sg.n||'',m:sg.m||''});
+    });});
+    hsave();try{localStorage.setItem('hours_sg_v','1');}catch(_){}
+  })();
   function tlab(ts){var d=new Date(ts),p=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2),r=fmtT(p);if(dkey(d)!==dkey(new Date()))r+=' · '+d.getDate()+'/'+(d.getMonth()+1);return r;}
   function pieces(t0,t1){
     var out=[],c=t0;
-    while(c<t1){var d=new Date(c),e=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1).getTime(),n=Math.min(e,t1);out.push({k:dkey(d),h:(n-c)/3600000});c=n;}
+    while(c<t1){
+      var d=new Date(c),ds=new Date(d.getFullYear(),d.getMonth(),d.getDate()).getTime(),e=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1).getTime(),n=Math.min(e,t1),a=(c-ds)/60000;
+      out.push({k:dkey(d),h:(n-c)/3600000,a:Math.round(a*100)/100,b:Math.round((a+(n-c)/60000)*100)/100});c=n;
+    }
     return out;
   }
-  function applySeg(ty,nm,k,h,sg){
-    var o=hget(k);
+  function applySeg(ty,nm,mm,p,sg){
+    var k=p.k,h=p.h,o=hget(k);
     if(ty==='s')o.s=hr2(Math.max(0,o.s+sg*h));
     else if(ty==='w')o.w=hr2(Math.max(0,o.w+sg*h));
     else{
@@ -809,25 +924,26 @@ var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة الي
       }
       o.f=Math.max(o.f,hr2(o.g+o.r));
     }
+    if(sg>0)o.sg.push({a:p.a,b:p.b,y:ty,n:nm,m:mm});
+    else{for(var i=o.sg.length-1;i>=0;i--){var x=o.sg[i];if(x.y===ty&&Math.abs(x.a-p.a)<.02&&Math.abs(x.b-p.b)<.02){o.sg.splice(i,1);break;}}}
     hput(k,o);
   }
   function addSeg(){
-    var hi=document.getElementById('hrDur'),ni=document.getElementById('hrNm');
+    var hi=document.getElementById('hrDur'),ni=document.getElementById('hrNm'),ne=document.getElementById('hrNote');
     var gapM=Math.max(0,Math.floor((Date.now()-upto)/60000)),m=Math.round(hnum(hi.value)*60);
     if(gapM<1){hmsg('لا يوجد وقت غير مسجّل حالياً');return;}
     if(!(m>0)){hi.focus();return;}
     var cut=m>gapM;if(cut)m=gapM;
-    var t0=upto,t1=t0+m*60000,nm=(htype==='g')?(ni.value.trim()||'استثمار'):'';
-    var ps=pieces(t0,t1);
-    ps.forEach(function(p){applySeg(htype,nm,p.k,p.h,1);});
-    segs.push({t0:t0,t1:t1,y:htype,n:nm,p:ps});upto=t1;upSave();
-    hi.value='';ni.value='';
+    var t0=upto,t1=t0+m*60000,nm=(htype==='g')?(ni.value.trim()||'استثمار'):'',mm=ne.value.trim();
+    pieces(t0,t1).forEach(function(p){applySeg(htype,nm,mm,p,1);});
+    segs.push({t0:t0,t1:t1,y:htype,n:nm,m:mm});upto=t1;upSave();
+    hi.value='';ni.value='';ne.value='';
     hmsg(cut?('أُضيف '+hf(m/60)+' س فقط، وهو كل الوقت غير المسجّل'):'');
     renderHours();
   }
   function undoSeg(){
     var sg=segs.pop();if(!sg)return;
-    sg.p.forEach(function(p){applySeg(sg.y,sg.n,p.k,p.h,-1);});
+    pieces(sg.t0,sg.t1).forEach(function(p){applySeg(sg.y,sg.n,sg.m||'',p,-1);});
     upto=sg.t0;upSave();hmsg('');
   }
   function hbar(o){
@@ -835,6 +951,33 @@ var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة الي
     [['hs',o.s],['hw',o.w],['hg',o.g],['hx',o.r],['hf',fr]].forEach(function(p){if(p[1]>0)h+='<i class="'+p[0]+'" style="width:'+(p[1]/24*100)+'%"></i>';});
     return h;
   }
+  var CL={s:'hs',w:'hw',g:'hg',r:'hx',f:'hf'}, TC={s:'cs',w:'cw',g:'cg',r:'cx',f:''};
+  function mlab(m){m=Math.round(m);var h=Math.floor(m/60)%24,mi=m%60;return fmtT(('0'+h).slice(-2)+':'+('0'+mi).slice(-2));}
+  function dayBar(k,live){
+    var o=hget(k),sg=o.sg.slice().sort(function(x,y){return x.a-y.a;});
+    if(!sg.length)return hbar(o);
+    var nowM=live?((Date.now()-new Date().setHours(0,0,0,0))/60000):1440,out=[],cur=0;
+    function gap(a,b){
+      if(b-a<=0.01)return;
+      if(live&&a<nowM){var m=Math.min(b,nowM);out.push(['hun',a,m,'']);if(b>m)out.push(['hfu',m,b,'']);}
+      else out.push([live?'hfu':'hun',a,b,'']);
+    }
+    sg.forEach(function(x){
+      if(x.a>cur)gap(cur,x.a);
+      out.push([CL[x.y]||'hf',x.a,x.b,(TYN[x.y]||'')+(x.n&&x.n!=='استثمار'?' · '+x.n:'')+(x.m?' — '+x.m:'')]);
+      cur=Math.max(cur,x.b);
+    });
+    if(cur<1440)gap(cur,1440);
+    return out.map(function(q){return '<i class="'+q[0]+'" style="width:'+((q[2]-q[1])/1440*100)+'%"'+(q[3]?' title="'+esc(q[3]).replace(/"/g,'&quot;')+'"':'')+'></i>';}).join('');
+  }
+  function sgList(k){
+    var a=hget(k).sg.slice().sort(function(x,y){return x.a-y.a;});
+    return a.map(function(x){
+      return '<li><b>'+(TYN[x.y]||'')+(x.n&&x.n!=='استثمار'?' · '+esc(x.n):'')+'<small dir="ltr">'+mlab(x.a)+' → '+mlab(x.b)+'</small>'+(x.m?'<small class="nt">'+esc(x.m)+'</small>':'')+'</b><span class="'+(TC[x.y]||'')+'" style="direction:rtl">'+hf((x.b-x.a)/60)+' س</span></li>';
+    }).join('');
+  }
+  function zc(v,c){return v>0?c:'';}
+  function lgd(c,cl,t,v){return '<span class="hrl'+(v>0?'':' z')+'" style="display:inline-flex;margin-inline-end:10px"><i class="'+c+'"></i>'+t+'&nbsp;<span class="'+zc(v,cl)+'">'+hf(v)+'</span></span>';}
   function renderHours(){
     var now=Date.now(),gapM=Math.max(0,Math.floor((now-upto)/60000));
     document.getElementById('hrGap').innerHTML=gapM>=1?('ماذا فعلت من <b>'+tlab(upto)+'</b> إلى <b>'+tlab(now)+'</b>؟ <span class="cx">('+hf(gapM/60)+' س لم تُسجَّل)</span>'):'<span class="cg">كل وقتك مسجّل لحد الآن ✓</span>';
@@ -845,16 +988,17 @@ var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة الي
     document.getElementById('invChips').innerHTML=ch;
     document.getElementById('hrUndo').hidden=!segs.length;
     var tk=dkey(new Date()),o=hget(tk);
-    document.getElementById('hrBar').innerHTML=hbar(o);
-    document.getElementById('hrRat').innerHTML='<span class="hrl" style="display:inline-flex;margin-inline-end:10px"><i class="hs"></i>نوم '+hf(o.s)+'</span><span class="hrl" style="display:inline-flex;margin-inline-end:10px"><i class="hw"></i>عمل '+hf(o.w)+'</span><span class="hrl" style="display:inline-flex;margin-inline-end:10px"><i class="hg"></i>استثمار '+hf(o.g)+'</span><span class="hrl" style="display:inline-flex"><i class="hx"></i>مهدور '+hf(o.r)+'</span>';
-    var sd=new Date();sd.setHours(0,0,0,0);var s0=sd.getTime(),th='';
-    for(var q=segs.length-1;q>=0;q--){var sg=segs[q];if(sg.t1<=s0)break;
-      th+='<li><b>'+TYN[sg.y]+(sg.n&&sg.n!=='استثمار'?' · '+esc(sg.n):'')+'<small dir="ltr">'+tlab(sg.t0)+' → '+tlab(sg.t1)+'</small></b><span style="direction:rtl">'+hf((sg.t1-sg.t0)/3600000)+' س</span></li>';}
-    document.getElementById('hrToday').innerHTML=th||'<li>لا توجد إضافات اليوم بعد</li>';
+    document.getElementById('hrBar').innerHTML=dayBar(tk,true);
+    document.getElementById('hrRat').innerHTML=lgd('hs','cs','نوم',o.s)+lgd('hw','cw','عمل',o.w)+lgd('hg','cg','استثمار',o.g)+lgd('hx','cx','مهدور',o.r);
+    document.getElementById('hrToday').innerHTML=sgList(tk)||'<li>لا توجد إضافات اليوم بعد</li>';
     var ks=Object.keys(hlog).filter(function(q){var t=hget(q);return /^\d{4}-\d{2}-\d{2}$/.test(q)&&t.s+t.w+t.f>0;}).sort().reverse(),h='',T={s:0,w:0,g:0,r:0};
-    ks.forEach(function(q){var t=hget(q),a=q.split('-');T.s+=t.s;T.w+=t.w;T.g+=t.g;T.r+=t.r;h+='<li class="hrh"><b>'+(+a[2])+'/'+(+a[1])+'</b><div class="hrbar mini">'+hbar(t)+'</div><span><em class="cs">'+hf(t.s)+'</em><em class="cw">'+hf(t.w)+'</em><em class="cg">'+hf(t.g)+'</em><em class="cx">'+hf(t.r)+'</em></span></li>';});
+    ks.forEach(function(q){
+      var t=hget(q),a=q.split('-');T.s+=t.s;T.w+=t.w;T.g+=t.g;T.r+=t.r;
+      h+='<li class="hrh" data-k="'+q+'"><b>'+(+a[2])+'/'+(+a[1])+'</b><div class="hrbar mini">'+dayBar(q,false)+'</div><span><em class="'+zc(t.s,'cs')+'">'+hf(t.s)+'</em><em class="'+zc(t.w,'cw')+'">'+hf(t.w)+'</em><em class="'+zc(t.g,'cg')+'">'+hf(t.g)+'</em><em class="'+zc(t.r,'cx')+'">'+hf(t.r)+'</em></span>'
+        +(hOpen===q?'<div class="hrdt"><ul class="dll hrdl">'+(sgList(q)||'<li>لا تفاصيل: هذا اليوم مسجّل بالمجموع فقط</li>')+'</ul></div>':'')+'</li>';
+    });
     document.getElementById('hrList').innerHTML=h||'<li>لا توجد أيام مسجّلة بعد</li>';
-    document.getElementById('hrTot').innerHTML=ks.length?('<b>'+ks.length+'</b> يوم مسجّل · نوم <span class="cs">'+hf(T.s)+'</span> · عمل <span class="cw">'+hf(T.w)+'</span> · مستثمر <span class="cg">'+hf(T.g)+'</span> · مهدور <span class="cx">'+hf(T.r)+'</span> ساعة'):'';
+    document.getElementById('hrTot').innerHTML=ks.length?('<b>'+ks.length+'</b> يوم مسجّل · نوم <span class="'+zc(T.s,'cs')+'">'+hf(T.s)+'</span> · عمل <span class="'+zc(T.w,'cw')+'">'+hf(T.w)+'</span> · مستثمر <span class="'+zc(T.g,'cg')+'">'+hf(T.g)+'</span> · مهدور <span class="'+zc(T.r,'cx')+'">'+hf(T.r)+'</span> ساعة'):'';
   }
   function hstat(t){var e=document.getElementById('hrSt');if(e)e.textContent=t;}
   function hsched(){hstat(hdb?(hready?'جارٍ الحفظ في السجل…':'بانتظار اتصال السجل…'):'محفوظ على هذا الجهاز فقط');clearTimeout(htm);htm=setTimeout(hflush,800);}
@@ -864,7 +1008,7 @@ var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة الي
     var ps=ks.map(function(k){
       var l=hget(k);if(!hlog[k].u){hlog[k].u=Date.now();hsave();}
       var uu=hlog[k].u;
-      return hdb.doc(hbase+'/'+k).set({s:l.s,w:l.w,f:l.f,g:l.g,r:l.r,h:l.h,gi:l.gi,u:uu}).then(function(){if(hlog[k]&&hlog[k].u===uu)delete hdirty[k];});
+      return hdb.doc(hbase+'/'+k).set({s:l.s,w:l.w,f:l.f,g:l.g,r:l.r,h:l.h,gi:l.gi,sg:l.sg,u:uu}).then(function(){if(hlog[k]&&hlog[k].u===uu)delete hdirty[k];});
     });
     Promise.all(ps).then(function(){if(!Object.keys(hdirty).length)hstat('السجل محفوظ دائماً ✓');}).catch(function(){hstat('تعذّر الحفظ في السجل، ستُعاد المحاولة');clearTimeout(htm);htm=setTimeout(hflush,15000);});
   }
@@ -873,7 +1017,7 @@ var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة الي
     snap.docs.forEach(function(d){
       var r=d.data()||{},k=d.id,l=hlog[k];
       if(!/^\d{4}-\d{2}-\d{2}$/.test(k))return;
-      if(!l||(+r.u||0)>(+l.u||0)){hlog[k]={s:+r.s||0,w:+r.w||0,f:+r.f||0,g:+r.g||0,r:+r.r||0,h:r.h?1:0,gi:Array.isArray(r.gi)?r.gi:undefined,u:+r.u||0};ch=true;}
+      if(!l||(+r.u||0)>(+l.u||0)){hlog[k]={s:+r.s||0,w:+r.w||0,f:+r.f||0,g:+r.g||0,r:+r.r||0,h:r.h?1:0,gi:Array.isArray(r.gi)?r.gi:undefined,sg:Array.isArray(r.sg)?r.sg:undefined,u:+r.u||0};ch=true;}
     });
     if(ch)hsave();
     return ch;
@@ -904,6 +1048,8 @@ var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة الي
   })();
   hr.addEventListener('click',function(e){
     e.stopPropagation();
+    var li=e.target.closest?e.target.closest('li.hrh'):null;
+    if(li&&!e.target.closest('button')){var kk=li.getAttribute('data-k');hOpen=(hOpen===kk)?'':kk;renderHours();return;}
     var t=e.target.closest?e.target.closest('button'):null;if(!t)return;
     var y=t.getAttribute('data-y');if(y){htype=y;hmsg('');renderHours();return;}
     var pc=t.getAttribute('data-p');if(pc!==null){document.getElementById('hrNm').value=planNames()[+pc]||'';document.getElementById('hrDur').focus();return;}
@@ -923,39 +1069,198 @@ var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة الي
   });
   hr.addEventListener('keydown',function(e){
     if(e.key!=='Enter')return;
-    if(e.target.id==='hrNm'){document.getElementById('hrDur').focus();}
+    if(e.target.id==='hrNm'||e.target.id==='hrNote'){document.getElementById('hrDur').focus();}
     else if(e.target.id==='hrDur'){addSeg();}
   });
   setInterval(function(){if(!hr.hidden&&!(document.activeElement&&document.activeElement.tagName==='INPUT'))renderHours();},30000);
   document.addEventListener('visibilitychange',function(){if(!document.hidden&&!hr.hidden)renderHours();});
-  var pl=document.getElementById('pl'), PLK='plans', plans=[];
+  var pl=document.getElementById('pl'), PLK='plans', plans=[], plEdit=false, plCtx=null, plPart='', plArm='', plFocus='', plLogOpen={};
   try{plans=JSON.parse(localStorage.getItem(PLK)||'[]');}catch(_){plans=[];}
   if(!Array.isArray(plans))plans=[];
+  function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,6);}
+  function plNorm(p){if(!p.i)p.i=uid();if(!Array.isArray(p.s))p.s=[];if(!Array.isArray(p.tk))p.tk=[];if(p.d&&!p.fin){p.fin='d';p.fe=p.fe||p.c||Date.now();}p.s.forEach(plNorm);}
+  plans=plans.filter(function(p){return p&&typeof p==='object'&&p.t;});
+  plans.forEach(plNorm);
   function plSave(){try{localStorage.setItem(PLK,JSON.stringify(plans));}catch(_){}}
-  function planNames(){var a=[];plans.forEach(function(p){if(p&&!p.d)a.push(p.t);});return a;}
-  function renderPlans(){
-    var h='',open=0;
-    plans.forEach(function(p,i){
-      if(!p.d)open++;
-      h+='<li class="plc'+(p.d?' dn':'')+'" data-i="'+i+'"><b>'+esc(p.t)+'</b><button type="button" class="mpx" data-i="'+i+'" aria-label="حذف">×</button></li>';
+  function planNames(){var a=[];plans.filter(function(p){return !p.fin;}).sort(function(x,y){return (y.g?1:0)-(x.g?1:0);}).forEach(function(p){a.push(p.t);});return a;}
+  function plFind(id,arr){arr=arr||plans;for(var i=0;i<arr.length;i++){if(arr[i].i===id)return {n:arr[i],a:arr,x:i};var r=plFind(id,arr[i].s);if(r)return r;}return null;}
+  function plCnt(n){var t=0,g=0;n.s.forEach(function(c){t++;if(c.st===1)g++;var r=plCnt(c);t+=r[0];g+=r[1];});return [t,g];}
+  function dlab(ts){var d=new Date(ts);return d.getDate()+'/'+(d.getMonth()+1)+'/'+d.getFullYear();}
+  function qa(t){return esc(t).replace(/"/g,'&quot;');}
+  function plInl(){var c=plCtx;return '<div class="plf"><input id="plIn" type="text" autocomplete="off" value="'+qa(c.v||'')+'" placeholder="'+(c.k==='ren'?'تعديل النص':'اكتب الخطوة')+'"><button type="button" data-a="sv">حفظ</button><button type="button" class="x" data-a="cn">×</button></div>';}
+  function plSteps(list,depth,ro){
+    var h='';
+    list.forEach(function(n){
+      var st=n.st||0,id=n.i;
+      h+='<div class="pls" style="margin-inline-start:'+(depth*14)+'px"><button type="button" class="plm s'+st+'" data-a="mk" data-i="'+id+'"'+(ro?' disabled':'')+' aria-label="علامة الخطوة">'+(st===1?'✓':st===2?'✗':'')+'</button><span class="plt">'+esc(n.t)+'</span>';
+      if(plEdit&&!ro)h+='<button type="button" class="plk" data-a="add" data-i="'+id+'">+</button><button type="button" class="plk" data-a="ren" data-i="'+id+'">✎</button><button type="button" class="plk" data-a="del" data-i="'+id+'">'+(plArm===id?'تأكيد؟':'×')+'</button>';
+      h+='</div>';
+      if(!ro&&plCtx&&plCtx.k!=='plan'&&plCtx.i===id)h+=plInl();
+      h+=plSteps(n.s,depth+1,ro);
     });
-    document.getElementById('plList').innerHTML=h||'<li>لا توجد مخططات بعد</li>';
-    document.getElementById('plCount').textContent=plans.length?('غير منجز: '+open+' · منجز: '+(plans.length-open)):'';
+    return h;
   }
-  function addPlan(){
-    var i=document.getElementById('plInp'),t=i.value.trim();
-    if(!t){i.focus();return;}
-    plans.unshift({t:t,d:0,c:Date.now()});plSave();i.value='';renderPlans();
+  function plTicks(p){
+    var h='';
+    if(p.tk.length)h+='<div class="pltk">'+new Array(p.tk.length+1).join('✓')+'</div>';
+    var ns=p.tk.filter(function(x){return x.n;}).slice(-3);
+    if(ns.length)h+='<div class="pltn">'+ns.map(function(x){var d=new Date(x.t);return (d.getDate()+'/'+(d.getMonth()+1))+' — '+esc(x.n);}).join('<br>')+'</div>';
+    return h;
   }
-  document.getElementById('plAdd').addEventListener('click',addPlan);
-  document.getElementById('plInp').addEventListener('keydown',function(e){if(e.key==='Enter')addPlan();});
-  document.getElementById('plList').addEventListener('click',function(e){
-    var b=e.target.closest&&e.target.closest('.mpx');
-    if(b){plans.splice(+b.getAttribute('data-i'),1);plSave();renderPlans();return;}
-    var li=e.target.closest&&e.target.closest('li.plc');if(!li)return;
-    var p=plans[+li.getAttribute('data-i')];if(!p)return;
-    p.d=p.d?0:1;plSave();renderPlans();
+  function plCard(p){
+    var cnt=plCnt(p),open=p.g||p.o,id=p.i;
+    var h='<li class="plc'+(p.g?' gl':'')+'" data-i="'+id+'">'+(p.g?'<div class="pgl">الهدف الحالي · الأولوية</div>':'');
+    h+='<div class="plh"><button type="button" class="plgb'+(p.g?' on':'')+'" data-a="gl" data-i="'+id+'" aria-label="هدف">★</button><b data-a="op" data-i="'+id+'">'+esc(p.t)+(cnt[0]?'<small>'+cnt[1]+' من '+cnt[0]+' خطوات</small>':'')+'</b>';
+    if(plEdit)h+='<button type="button" class="plk" data-a="add" data-i="'+id+'">+ خطوة</button><button type="button" class="plk" data-a="ren" data-i="'+id+'">✎</button><button type="button" class="plk" data-a="del" data-i="'+id+'">'+(plArm===id?'تأكيد؟':'×')+'</button>';
+    h+='</div>';
+    h+='<div class="plst"><button type="button" data-a="dn" data-i="'+id+'">✓ تم</button><button type="button" data-a="pt" data-i="'+id+'">◐ جزئي</button><button type="button" data-a="fl" data-i="'+id+'">✗ لم يُنجز</button></div>';
+    h+=plTicks(p);
+    if(plPart===id)h+='<div class="plf"><input id="plPn" type="text" autocomplete="off" placeholder="ملاحظة (اختياري)"><button type="button" data-a="pv" data-i="'+id+'">حفظ</button><button type="button" class="x" data-a="pc">×</button></div>';
+    if(plCtx&&plCtx.k!=='plan'&&plCtx.i===id)h+=plInl();
+    if(open){
+      if(p.s.length)h+='<div class="plsb">'+plSteps(p.s,0,false)+'</div>';
+      else h+='<div class="plhint">لا توجد خطوات (اختيارية). من «تعديل» تضيف خطوات لهذا المخطط</div>';
+    }
+    return h+'</li>';
+  }
+  function plLogCard(p){
+    var ok=p.fin==='d',open=plLogOpen[p.i],id=p.i;
+    var h='<li class="plc" data-i="'+id+'"><div class="plh"><span class="plmk '+(ok?'g':'r')+'">'+(ok?'✓':'✗')+'</span><b data-a="lo" data-i="'+id+'">'+esc(p.t)+'<small>'+(ok?'تم':'لم يُنجز')+' · '+dlab(p.fe||p.c||Date.now())+(p.tk.length?' · جزئي ×'+p.tk.length:'')+'</small></b><button type="button" class="plk" data-a="rs" data-i="'+id+'">إرجاع</button>';
+    if(plEdit)h+='<button type="button" class="plk" data-a="del" data-i="'+id+'">'+(plArm===id?'تأكيد؟':'×')+'</button>';
+    h+='</div>';
+    if(open){h+=plTicks(p);h+=p.s.length?'<div class="plsb">'+plSteps(p.s,0,true)+'</div>':'<div class="plhint">لا خطوات</div>';}
+    return h+'</li>';
+  }
+  function renderPlans(){
+    var act=plans.filter(function(p){return !p.fin;}).sort(function(x,y){return (y.g?1:0)-(x.g?1:0);});
+    var dn=plans.filter(function(p){return p.fin;}).sort(function(x,y){return (y.fe||0)-(x.fe||0);});
+    document.getElementById('plList').innerHTML=act.map(plCard).join('')||'<li>لا توجد مخططات بعد، اضغط «+ إضافة»</li>';
+    document.getElementById('plLog').innerHTML=dn.map(plLogCard).join('')||'<li>السجل فارغ</li>';
+    var okc=dn.filter(function(p){return p.fin==='d';}).length;
+    document.getElementById('plCount').textContent=plans.length?('قيد التنفيذ: '+act.length+' · منجز: '+okc+' · لم يُنجز: '+(dn.length-okc)):'';
+    var f=document.getElementById('plForm');f.hidden=!(plCtx&&plCtx.k==='plan');
+    var eb=document.getElementById('plEdB');eb.textContent=plEdit?'تم':'تعديل';eb.setAttribute('aria-pressed',plEdit?'true':'false');
+    if(plFocus){var id=plFocus==='plan'?'plInp':plFocus==='part'?'plPn':'plIn';plFocus='';setTimeout(function(){var e=document.getElementById(id);if(e)e.focus();},0);}
+  }
+  function plSaveCtx(){
+    if(!plCtx)return;
+    var inp=document.getElementById(plCtx.k==='plan'?'plInp':'plIn');if(!inp)return;
+    var t=inp.value.trim();if(!t){inp.focus();return;}
+    if(plCtx.k==='plan'){plans.unshift({i:uid(),t:t,c:Date.now(),s:[],tk:[],fin:0,g:0});inp.value='';}
+    else if(plCtx.k==='step'){var f=plFind(plCtx.i);if(f){f.n.s.push({i:uid(),t:t,c:Date.now(),s:[],st:0});f.n.o=1;}}
+    else if(plCtx.k==='ren'){var r=plFind(plCtx.i);if(r)r.n.t=t;}
+    plCtx=null;plSave();renderPlans();
+  }
+  pl.addEventListener('click',function(e){
+    e.stopPropagation();
+    var b=e.target.closest&&e.target.closest('[data-a]');if(!b)return;
+    var a=b.getAttribute('data-a'),id=b.getAttribute('data-i'),f=id?plFind(id):null;
+    if(a!=='del')plArm='';
+    if(a==='np'){plCtx={k:'plan'};plFocus='plan';plPart='';}
+    else if(a==='ed'){plEdit=!plEdit;if(!plEdit)plCtx=null;}
+    else if(a==='sv'){plSaveCtx();return;}
+    else if(a==='cn'){plCtx=null;}
+    else if(a==='gl'&&f){if(f.n.g)f.n.g=0;else{plans.forEach(function(x){x.g=0;});f.n.g=1;}plSave();}
+    else if(a==='op'&&f){f.n.o=f.n.o?0:1;plSave();}
+    else if(a==='dn'&&f){f.n.fin='d';f.n.d=1;f.n.fe=Date.now();f.n.g=0;plPart='';plSave();}
+    else if(a==='fl'&&f){f.n.fin='x';f.n.d=0;f.n.fe=Date.now();f.n.g=0;plPart='';plSave();}
+    else if(a==='pt'&&f){plPart=id;plFocus='part';}
+    else if(a==='pv'&&f){var pn=document.getElementById('plPn');f.n.tk.push({t:Date.now(),n:pn?pn.value.trim():''});plPart='';plSave();}
+    else if(a==='pc'){plPart='';}
+    else if(a==='mk'&&f){f.n.st=((f.n.st||0)+1)%3;plSave();}
+    else if(a==='add'&&f){plCtx={k:'step',i:id};plFocus='in';plPart='';}
+    else if(a==='ren'&&f){plCtx={k:'ren',i:id,v:f.n.t};plFocus='in';plPart='';}
+    else if(a==='del'&&f){if(plArm===id){f.a.splice(f.x,1);plArm='';plSave();}else{plArm=id;}}
+    else if(a==='rs'&&f){f.n.fin=0;f.n.d=0;f.n.fe=0;plSave();}
+    else if(a==='lo'){plLogOpen[id]=!plLogOpen[id];}
+    renderPlans();
   });
+  pl.addEventListener('keydown',function(e){
+    if(e.key!=='Enter')return;
+    if(e.target.id==='plInp'||e.target.id==='plIn')plSaveCtx();
+    else if(e.target.id==='plPn'){var bt=pl.querySelector('[data-a="pv"]');if(bt)bt.click();}
+  });
+  plSave();
+
+  var hb=document.getElementById('hb'), HBK='habits', habits=[], hbEdit=false, hbDay=0, hbKind='a', hbArm='', hbAdd=false;
+  try{habits=JSON.parse(localStorage.getItem(HBK)||'[]');}catch(_){habits=[];}
+  if(!Array.isArray(habits))habits=[];
+  habits=habits.filter(function(h){return h&&h.n;});
+  habits.forEach(function(h){if(!h.i)h.i=uid();if(!h.d||typeof h.d!=='object')h.d={};if(h.k!=='q')h.k='a';});
+  function hbSave(){try{localStorage.setItem(HBK,JSON.stringify(habits));}catch(_){}}
+  function hbOk(h,v){return h.k==='a'?v===1:v===0;}
+  function hbDK(off){var d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-off);return dkey(d);}
+  function hbStreak(h){
+    var n=0,d=new Date();d.setHours(12,0,0,0);
+    var v=h.d[dkey(d)];
+    if(v!==undefined){if(!hbOk(h,v))return 0;n=1;}
+    d.setDate(d.getDate()-1);
+    while(n<400){var x=h.d[dkey(d)];if(x===undefined||!hbOk(h,x))break;n++;d.setDate(d.getDate()-1);}
+    return n;
+  }
+  function hbBest(h){
+    var best=0,run=0,last=null;
+    Object.keys(h.d).sort().forEach(function(k){
+      var q=k.split('-'),dn=Date.UTC(+q[0],+q[1]-1,+q[2])/86400000;
+      if(hbOk(h,h.d[k])){run=(last!==null&&dn-last===1)?run+1:1;last=dn;if(run>best)best=run;}
+      else{run=0;last=null;}
+    });
+    return best;
+  }
+  function hbFind(id){for(var i=0;i<habits.length;i++)if(habits[i].i===id)return {h:habits[i],x:i};return null;}
+  function hbCard(h){
+    var q=h.k==='q',st=Math.min(40,hbStreak(h)),v=h.d[hbDK(hbDay)],id=h.i,cells='',fails=0;
+    for(var i=0;i<40;i++)cells+='<i'+(i<st?' class="on"':'')+'></i>';
+    Object.keys(h.d).forEach(function(k){if(!hbOk(h,h.d[k]))fails++;});
+    var c1=v===1?(q?'r':'g'):'',c0=v===0?(q?'g':'r'):'';
+    var out='<li class="hbc" data-i="'+id+'"><div class="hbh"><b>'+esc(h.n)+'</b>';
+    if(hbEdit)out+='<button type="button" class="plk" data-a="del" data-i="'+id+'">'+(hbArm===id?'تأكيد؟':'×')+'</button>';
+    out+='</div>';
+    if(h.fin){
+      return out+'<div class="hbf">✓ اكتملت 40 يوماً · '+dlab(h.fin)+'</div><div class="hbg">'+new Array(41).join('<i class="on"></i>')+'</div></li>';
+    }
+    out+='<div class="hbg">'+cells+'</div>';
+    out+='<div class="hbm">اليوم '+st+' من 40 · أفضل سلسلة '+Math.max(st,hbBest(h))+' · أيام الإخفاق '+fails+'</div>';
+    out+='<div class="hbb"><button type="button" class="'+c1+'" data-a="m1" data-i="'+id+'">'+(q?'✗ فعلتها':'✓ فعلتها')+'</button><button type="button" class="'+c0+'" data-a="m0" data-i="'+id+'">'+(q?'✓ لم أفعلها':'✗ ما فعلتها')+'</button></div>';
+    return out+'</li>';
+  }
+  function renderHabits(){
+    var act=habits.filter(function(h){return !h.fin;});
+    document.getElementById('hbA').innerHTML=act.filter(function(h){return h.k==='a';}).map(hbCard).join('')||'<li>لا توجد عادات</li>';
+    document.getElementById('hbQ').innerHTML=act.filter(function(h){return h.k==='q';}).map(hbCard).join('')||'<li>لا توجد عادات</li>';
+    document.getElementById('hbF').innerHTML=habits.filter(function(h){return h.fin;}).map(hbCard).join('')||'<li>لم تكتمل أي عادة بعد</li>';
+    document.getElementById('hbForm').hidden=!hbAdd;
+    var eb=document.getElementById('hbEdB');eb.textContent=hbEdit?'تم':'تعديل';eb.setAttribute('aria-pressed',hbEdit?'true':'false');
+    var q=function(a,on){var e=hb.querySelector('[data-a="'+a+'"]');if(e)e.setAttribute('aria-pressed',on?'true':'false');};
+    q('ka',hbKind==='a');q('kq',hbKind==='q');q('d0',hbDay===0);q('d1',hbDay===1);
+  }
+  function hbSaveNew(){
+    var i=document.getElementById('hbInp'),t=i.value.trim();if(!t){i.focus();return;}
+    habits.push({i:uid(),n:t,k:hbKind,c:Date.now(),d:{},fin:0});
+    i.value='';hbAdd=false;hbSave();renderHabits();
+  }
+  hb.addEventListener('click',function(e){
+    e.stopPropagation();
+    var b=e.target.closest&&e.target.closest('[data-a]');if(!b)return;
+    var a=b.getAttribute('data-a'),id=b.getAttribute('data-i'),f=id?hbFind(id):null;
+    if(a!=='del')hbArm='';
+    if(a==='np'){hbAdd=!hbAdd;if(hbAdd)setTimeout(function(){document.getElementById('hbInp').focus();},0);}
+    else if(a==='ed'){hbEdit=!hbEdit;}
+    else if(a==='ka'){hbKind='a';}
+    else if(a==='kq'){hbKind='q';}
+    else if(a==='d0'){hbDay=0;}
+    else if(a==='d1'){hbDay=1;}
+    else if(a==='sv'){hbSaveNew();return;}
+    else if((a==='m1'||a==='m0')&&f&&!f.h.fin){
+      var v=a==='m1'?1:0,k=hbDK(hbDay);
+      if(f.h.d[k]===v)delete f.h.d[k];else f.h.d[k]=v;
+      if(hbStreak(f.h)>=40)f.h.fin=Date.now();
+      hbSave();
+    }
+    else if(a==='del'&&f){if(hbArm===id){habits.splice(f.x,1);hbArm='';hbSave();}else hbArm=id;}
+    renderHabits();
+  });
+  hb.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.id==='hbInp')hbSaveNew();});
   function hmf(n){return Math.round(n).toLocaleString('en-US');}
   function dayBO(t){
     var its=Array.isArray(t.items)?t.items:[],sp=dsplit(its),b=0,o=0,sum=0;
@@ -971,15 +1276,60 @@ var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة الي
     Object.keys(hlog).forEach(function(d){if(d.indexOf(pre)===0){var x=hget(d);m.g+=x.g;m.r+=x.r;}});
     Object.keys(log).forEach(function(d){if(d.indexOf(pre)===0){var t=log[d]||{};m.e+=(t.earned||0);var s2=dayBO(t);m.b+=s2.b;m.o+=s2.o;}});
     mexp.forEach(function(e2){if(e2.m===mk)m.b+=e2.a;});
-    function sp(b,o){var h='';if(b>0)h+='<span class="b">-'+hmf(b)+'</span>';if(o>0)h+='<span class="r">-'+hmf(o)+'</span>';return h||'<span>0</span>';}
-    el.innerHTML='<table class="hmt"><thead><tr><th></th><th>اليوم</th><th>هذا الشهر</th></tr></thead><tbody>'
-      +'<tr><td>وقت مهدور</td><td class="r" style="direction:rtl">'+hf(th.r)+' س</td><td class="r" style="direction:rtl">'+hf(hr2(m.r))+' س</td></tr>'
-      +'<tr><td>وقت مستثمر</td><td class="g" style="direction:rtl">'+hf(th.g)+' س</td><td class="g" style="direction:rtl">'+hf(hr2(m.g))+' س</td></tr>'
-      +'<tr><td>مكتسب</td><td class="g">+'+hmf(tl.earned||0)+'</td><td class="g">+'+hmf(m.e)+'</td></tr>'
-      +'<tr><td>منفق</td><td>'+sp(tb.b,tb.o)+'</td><td>'+sp(m.b,m.o)+'</td></tr>'
-      +'</tbody></table>'
-      +'<div class="dlnote">الأزرق إنفاق لازم (إنفاقي الشهري وما كان ضمن الحد)، والأحمر غير لازم · المبالغ بالدينار IQD</div>';
+    function tm(v){return hf(v)+' س';}
+    function mo(v,sg){return v>0?sg+hmf(v):'0';}
+    function row(l,a,ca,b,cb,rtl){var st=rtl?' style="direction:rtl"':'';return '<tr><td>'+l+'</td><td class="'+ca+'"'+st+'>'+a+'</td><td class="'+cb+'"'+st+'>'+b+'</td></tr>';}
+    var mr=hr2(m.r),mg=hr2(m.g);
+    var h='<table class="hmt"><thead><tr><th></th><th>اليوم</th><th>هذا الشهر</th></tr></thead><tbody>'
+      +row('وقت مهدور',tm(th.r),th.r>0?'r':'',tm(mr),mr>0?'r':'',1)
+      +row('وقت مستثمر',tm(th.g),th.g>0?'g':'',tm(mg),mg>0?'g':'',1)
+      +row('مكتسب',mo(tl.earned||0,'+'),(tl.earned||0)>0?'g':'',mo(m.e,'+'),m.e>0?'g':'')
+      +row('إنفاق إلزامي',mo(tb.b,'-'),tb.b>0?'b':'',mo(m.b,'-'),m.b>0?'b':'')
+      +row('إنفاق غير إلزامي',mo(tb.o,'-'),tb.o>0?'r':'',mo(m.o,'-'),m.o>0?'r':'')
+      +'</tbody></table>';
+    var act=habits.filter(function(x){return !x.fin;});
+    if(act.length){
+      h+='<table class="hmt"><thead><tr><th>العادات</th><th>اليوم</th><th>هذا الشهر</th></tr></thead><tbody>';
+      [['a','عادات أكتسبها'],['q','عادات أتخلص منها']].forEach(function(g){
+        var L=act.filter(function(x){return x.k===g[0];});if(!L.length)return;
+        h+='<tr class="sh"><td colspan="3">'+g[1]+'</td></tr>';
+        L.forEach(function(x){
+          var v=x.d[tk],ok=0,bad=0;
+          Object.keys(x.d).forEach(function(d){if(d.indexOf(pre)===0){if(hbOk(x,x.d[d]))ok++;else bad++;}});
+          var mk2=v===undefined?'<span class="hbd">○</span>':(hbOk(x,v)?'<span class="hbd g">✓</span>':'<span class="hbd r">✗</span>');
+          h+='<tr><td>'+esc(x.n)+'<small>'+Math.min(40,hbStreak(x))+' من 40</small></td><td>'+mk2+'</td><td><span class="in hbd'+(ok>0?' g':'')+'">✓ '+ok+'</span><span class="in hbd'+(bad>0?' r':'')+'">✗ '+bad+'</span></td></tr>';
+        });
+      });
+      h+='</tbody></table>';
+    }
+    var fin=habits.length-act.length;
+    el.innerHTML=h+'<div class="dlnote">الأزرق إنفاق إلزامي (إنفاقي الشهري وما كان ضمن الحد)، والأحمر غير إلزامي · الأبيض يعني لم يُسجَّل بعد · المبالغ بالدينار IQD'+(fin?' · عادات اكتملت: '+fin:'')+'</div>';
   }
+  var bk=document.getElementById('hm');
+  function bkMsg(t){var e=document.getElementById('bkMsg');if(e)e.textContent=t||'';}
+  bk.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('[data-b]');if(!b)return;
+    var a=b.getAttribute('data-b'),box=document.getElementById('bkBox'),tx=document.getElementById('bkTx');
+    if(a==='ex'){
+      var d={};try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);d[k]=localStorage.getItem(k);}}catch(_){}
+      tx.value=JSON.stringify({app:'tamouhi',v:1,t:Date.now(),data:d});
+      box.hidden=false;bkMsg('انسخ هذا النص واحفظه (مثلاً في ملاحظاتك أو رسائلك المحفوظة). لاستعادته الصقه هنا واضغط تطبيق الاستعادة');
+    }
+    else if(a==='im'){tx.value='';box.hidden=false;bkMsg('الصق النسخة الاحتياطية هنا ثم اضغط تطبيق الاستعادة');tx.focus();}
+    else if(a==='cp'){
+      tx.focus();tx.select();
+      var ok=false;try{ok=document.execCommand('copy');}catch(_){}
+      if(!ok&&navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(tx.value).then(function(){bkMsg('تم النسخ ✓');}).catch(function(){bkMsg('تعذّر النسخ تلقائياً، حدّد النص وانسخه يدوياً');});}
+      else bkMsg(ok?'تم النسخ ✓':'تعذّر النسخ تلقائياً، حدّد النص وانسخه يدوياً');
+    }
+    else if(a==='ap'){
+      var o=null;try{o=JSON.parse(tx.value);}catch(_){}
+      if(!o||o.app!=='tamouhi'||!o.data){bkMsg('النص غير صالح');return;}
+      try{Object.keys(o.data).forEach(function(k){if(typeof o.data[k]==='string')localStorage.setItem(k,o.data[k]);});}catch(_){bkMsg('تعذّرت الاستعادة');return;}
+      bkMsg('تمت الاستعادة ✓ جارٍ إعادة التشغيل…');setTimeout(function(){location.reload();},700);
+    }
+    else if(a==='cl'){box.hidden=true;bkMsg('');}
+  });
   document.addEventListener('visibilitychange',function(){if(!document.hidden&&home)renderHome();});
   var QS=["الطموح وقودٌ لا ينفد لمن يحسن إشعاله.", "من لا يحلم بالقمة يرضى بالسفح.", "اجعل حلمك أكبر من خوفك، وسترى الطريق.", "لا تطلب القليل من الدنيا وأنت قادر على الكثير.", "العظماء بدأوا بخطوةٍ لم يصفّق لها أحد.", "حلمٌ بلا عمل أمنيةٌ تتبخر عند الصباح.", "اطمح إلى ما يخيفك، فهناك يبدأ النمو.", "كل قمةٍ بدأت بقدمٍ رفضت أن تتراجع.", "من وضع هدفاً عالياً شدّ نفسه إليه.", "لا تُصغِّر أحلامك لتناسب من حولك.", "الثروة تبدأ فكرةً وتكتمل إصراراً.", "اصنع من طموحك خطة، ومن خطتك عادة.", "لا يصل إلى البعيد إلا من تحمّل طول الطريق.", "الفرصة تحب من يستعدّ لها قبل أن تأتي.", "اطلب المجد بعرق جبينك لا بانتظار الحظ.", "من ينام على حلمه يستيقظ على ندمه.", "الحلم الكبير يحتاج صبراً أكبر.", "كن جائعاً للنجاح حتى تشبع من الإنجاز.", "لا سقف لمن لم يضع لنفسه سقفاً.", "إذا ضاق الطريق فاصنع طريقاً آخر.", "النجاح لا يأتي إلى من ينتظره، بل إلى من يطارده.", "اجعل كل يوم درجةً في سلّم أحلامك.", "من أراد العلا فليدفع ثمنها سهراً وجهداً.", "لا تقارن بدايتك بنهاية غيرك.", "الإصرار يجعل المستحيل مسألة وقت.", "كل إنجازٍ عظيم كان في يومٍ ما فكرةً مجنونة.", "اكبر من ظروفك قبل أن تكبر عليك.", "اطمح بعقلك، وابنِ بيدك، وانتظر بثقتك.", "الطموح لا يعرف الإجازة.", "تعلّم من السقوط ثم اصعد أعلى.", "من عرف وجهته هان عليه السفر.", "اجعل رؤيتك أوضح من ضجيج المتشككين.", "لا يهزم الطموحَ إلا التوقف.", "اسعَ، فالأبواب تُفتح لمن يطرقها طويلاً.", "القوة الحقيقية أن تقف بعد أن تسقط مرات.", "الصلب لا يخشى النار، فهي التي تصقله.", "اشتدّ عودك بالمحن، فالأشجار القوية نمت في الرياح.", "القوي من ملك نفسه عند الغضب.", "لا تطلب حملاً أخفّ، بل ظهراً أقوى.", "الضعف يبدأ حين تقول لا أستطيع.", "القوة هدوء من يعرف قدرته.", "من هزم خوفه انتصر قبل أن يبدأ المعركة.", "الألم مدرّبٌ قاسٍ لكنه يصنع الأبطال.", "كن جبلاً لا تهزّه العواصف.", "لا ينكسر من تعلّم كيف ينحني ثم يقف.", "القوة أن تصمت وأنت قادر على الرد.", "عضلات الجسد تُبنى بالتمرين، وعضلات الروح بالصبر.", "من احتمل ما لا يُحتمل صار شيئاً لا يُهزم.", "لا تنتظر الظروف الملائمة، فالأقوياء يصنعونها.", "كل جرحٍ شفيتَ منه صار درعاً.", "الخوف يصغر كلما واجهته.", "القوة قرارٌ يُتخذ كل صباح.", "لا تكسرك الأيام إن كان قلبك من حديد.", "اصمد، فالعاصفة تمرّ والجذور تبقى.", "من لم يجرّب التعب لم يعرف طعم الانتصار.", "اجعل صمودك أعلى من صوت الشدائد.", "الاستسلام آخر ما يفعله القوي.", "لا تقِس قوتك بما ترفعه، بل بما تتحمله.", "الهيبة تصنعها الأفعال لا الصراخ.", "إذا ثقلت عليك الحياة فاشتدّ ولا تتراجع.", "الشجاع يخاف، لكنه يمضي.", "قوتك في قدرتك على البدء من جديد.", "ما لا يكسرك يصنع منك أقوى.", "اجعل جسدك قوياً وعقلك أقوى وإرادتك أقوى منهما.", "الأسد لا يلتفت إلى نباح الكلاب.", "القوة في الهدوء قبل العاصفة وبعدها.", "لا أحد يمنحك القوة، بل تنتزعها من تعبك.", "الشخصية القوية تُعرف بالمواقف لا بالأقوال.", "كن أنت، فالنسخ لا قيمة لها.", "الاحترام يُكتسب بالثبات لا بالصوت العالي.", "من عرف قيمة نفسه لم يتسوّل تقدير الآخرين.", "الشخصية مرآة قراراتك الصغيرة.", "قل كلمتك بثقة، وامضِ.", "لا تغيّر مبادئك لأن الطريق صعب.", "الهدوء شخصيةٌ لا تحتاج إلى إثبات.", "من ملك لسانه ملك هيبته.", "العظيم يتواضع عن قدرة لا عن ضعف.", "لا تجعل رأي الناس ميزان قيمتك.", "الثقة بالنفس تبدأ بوعدٍ تفي به لنفسك.", "كن صاحب كلمة، فالكلمة وجه الرجل.", "الوقار لا يُشترى، بل يُبنى بالأخلاق.", "شخصيتك ما تفعله حين لا يراك أحد.", "لا تبرّر نفسك لمن لا يريد أن يفهم.", "الجرأة أن تقول لا حين يقول الجميع نعم.", "كن حاضراً بأثرك قبل حضورك.", "الأصيل لا يحتاج إلى تقليد.", "من لم يعرف حدوده فرض عليه الناس حدوداً.", "الاتزان يمنحك سلطةً لا يمنحها المنصب.", "كن واضحاً كالشمس، وثابتاً كالصخر.", "الصدق شجاعة، والشجاعة شخصية.", "لا تمدح نفسك، ودع أعمالك تتكلم.", "من وثق بنفسه وثق به الناس.", "الشخصية الجذابة تبدأ بالاحترام وتنتهي بالأثر.", "لا تكن ظلاً لأحد وأنت قادر على أن تكون نوراً.", "القائد يُعرف في الأزمات لا في الرخاء.", "أنت لا تحتاج إذن أحد لتكون عظيماً.", "حافظ على هيبتك بعملك، وعلى قلبك بتواضعك.", "اجمع بين صلابة الرأي ولين الكلمة.", "من عرف ماذا يريد عرف كيف يتصرف.", "اصنع اسمك بعملك، ولا تنتظر أن يمنحه لك أحد."];
   for(var i=QS.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=QS[i];QS[i]=QS[j];QS[j]=t;}
@@ -1001,7 +1351,7 @@ var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة الي
     if(e.target.closest&&e.target.closest('.bar,.sv'))return;
     if(!home){
       btns.forEach(function(o){o.setAttribute('aria-pressed','false');});
-      showPanel(-1);
+      showPanel('');
     }else{qNext();}
     qLoop();
   });
@@ -1021,7 +1371,7 @@ var AMB=["طموحك ما يتحقق بالنية، يتحقق بخطوة الي
     b.addEventListener('click',function(){
       var on=b.getAttribute('aria-pressed')!=='true';
       btns.forEach(function(o){o.setAttribute('aria-pressed',(o===b&&on)?'true':'false');});
-      showPanel(on?Array.prototype.indexOf.call(btns,b):-1);
+      showPanel(on?b.getAttribute('data-t'):'');
     });
   });
 })();
