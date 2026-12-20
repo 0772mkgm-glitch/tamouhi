@@ -10,7 +10,8 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=IBM+Plex+Sans+Arabic:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=IBM+Plex+Sans+Arabic:wght@500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=IBM+Plex+Sans+Arabic:wght@500&display=swap"></noscript>
 <style>
 :root{box-sizing:border-box;}
 html,body{height:100%;margin:0;background:#0b0b0d}
@@ -208,6 +209,10 @@ html,body{height:100%;margin:0;background:#0b0b0d}
 .hbb button.r{background:#ff6b6b;border-color:#ff6b6b;color:#1a0808}
 .hbf{color:#4ade80;font-size:12px}
 .hbd.g{color:#4ade80}.hbd.r{color:#ff6b6b}
+.dll .y,.dlout .y,.hmt .y,.hmt td.y{color:#fbbf24}
+.plh b small.y{color:#fbbf24;opacity:1}
+#dlPlanSel{margin-top:8px;text-align:right}
+#dlPlanSel option{background:#222;color:#fff}
 </style>
 </head>
 <body>
@@ -215,24 +220,21 @@ html,body{height:100%;margin:0;background:#0b0b0d}
 <h1 class="title">طموحي</h1>
 <p class="qt" id="qt" aria-live="polite"></p>
 <nav class="bar" aria-label="الأقسام">
-<button type="button" aria-pressed="false" data-t="sv"><svg viewBox="0 0 24 24"><path d="M3 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/><path d="M3 7l12-3v3"/><circle cx="17" cy="14" r="1.2"/></svg>مدخراتي</button>
+<button type="button" aria-pressed="false" data-t="hm"><svg viewBox="0 0 24 24"><path d="M5 20v-8M12 20V5M19 20v-5"/><path d="M3 20h18"/></svg>ملخصي</button>
 <button type="button" aria-pressed="false" data-t="dl"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>مصروفاتي وادخاري اليومي</button>
 <button type="button" aria-pressed="false" data-t="hr"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ساعاتي وأيامي</button>
 <button type="button" aria-pressed="false" data-t="pl"><svg viewBox="0 0 24 24"><path d="M5 4h11a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2z"/><path d="M9 9h6M9 13h6"/></svg>مخططاتي</button>
 <button type="button" aria-pressed="false" data-t="hb"><svg viewBox="0 0 24 24"><path d="M12 21v-8"/><path d="M12 13c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M12 16c0-3-2-5-6-5 0 3 2 5 6 5z"/></svg>عاداتي</button>
 <button type="button" aria-pressed="false" data-t="rm"><svg viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0 1 12 0v6l2 2H4z"/><path d="M10 21a2 2 0 0 0 4 0"/></svg>تذكيراتي</button>
-<button type="button" aria-pressed="false" data-t="mp"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>انفاقي الشهري</button>
-<button type="button" aria-pressed="false" data-t="lv"><svg viewBox="0 0 24 24"><path d="M12 21C5 16.800 2 13 2 9.300 2 6.500 4.200 4.500 6.800 4.500c1.800 0 3.600 1 5.200 3 1.600-2 3.400-3 5.200-3C19.800 4.500 22 6.500 22 9.300c0 3.700-3 7.500-10 11.700z"/></svg>علاقاتي العاطفية</button>
-<button type="button" aria-pressed="false" data-t="ambn"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>طموحي</button>
 <button type="button" aria-pressed="false" data-t="sk"><svg viewBox="0 0 24 24"><path d="M12 3l2.700 5.600 6.100.9-4.400 4.300 1 6.100L12 17l-5.400 2.900 1-6.100L3.200 9.500l6.100-.9z"/></svg>مهاراتي</button>
 </nav>
-<section class="sv" id="hm">
+<section class="sv" id="hm" hidden>
 <div class="svl">ملخّصي</div>
 <div id="hmBody"></div>
 <div class="bkp"><button type="button" class="dlcb" data-b="ex">نسخة احتياطية</button><button type="button" class="dlcb" data-b="im">استعادة</button></div>
 <div id="bkBox" hidden><textarea id="bkTx" class="mpin" rows="5" style="direction:ltr;font-size:11px" autocomplete="off" spellcheck="false"></textarea><div class="invc"><button type="button" class="dlcb" data-b="cp">نسخ</button><button type="button" class="dlcb" data-b="ap">تطبيق الاستعادة</button><button type="button" class="dlcb" data-b="cl">إغلاق</button></div><div class="hrm" id="bkMsg"></div></div>
 </section>
-<section class="sv" id="sv" hidden>
+<section class="sv" id="sv">
 <div class="svl">مدخراتي</div>
 <button type="button" class="svamt" id="svAmt" dir="ltr"></button>
 <div class="sved" id="svEdit" hidden><input id="svInp" inputmode="numeric" autocomplete="off" placeholder="0" aria-label="المبلغ بالدينار العراقي"><span>IQD</span><button type="button" id="svSave">حفظ</button></div>
@@ -243,9 +245,10 @@ html,body{height:100%;margin:0;background:#0b0b0d}
 <section class="sv" id="dl" hidden>
 <div class="svl">مصروفاتي وادخاري اليومي</div>
 <div class="dld" id="dlDate"></div>
-<label class="dlf" for="dlSpent">كم أنفقت اليوم</label> <button type="button" class="dlcb" id="dlcToggle">مخصص</button>
+<label class="dlf" for="dlSpent">كم أنفقت اليوم</label> <button type="button" class="dlcb" id="dlcToggle">مخصص</button> <button type="button" class="dlcb" id="dlPlanToggle" aria-pressed="false">مخطط له</button>
 <div class="npw"><input class="mpin" id="dlName" type="text" autocomplete="off" placeholder="اسم الإنفاق" aria-label="اسم الإنفاق"><button type="button" class="npa" id="dlArrow" aria-label="الأسماء المحفوظة">▾</button></div>
 <ul class="npl" id="dlPick" hidden></ul>
+<div id="dlPlanWrap" hidden><select class="mpin" id="dlPlanSel" aria-label="المخطط أو الخطوة"></select><div class="mphint">يُسجَّل هذا الإنفاق (باللون الأصفر) في المخطط أو الخطوة المختارة أيضاً</div></div>
 <div class="dlcp" id="dlcPanel" hidden>
 <input class="mpin" id="dlcName" type="text" autocomplete="off" placeholder="اسم الإنفاق" aria-label="اسم الإنفاق">
 <input class="mpin" id="dlcLim" inputmode="numeric" autocomplete="off" placeholder="الحد المخصص له باليوم" aria-label="الحد المخصص">
@@ -437,19 +440,21 @@ html,body{height:100%;margin:0;background:#0b0b0d}
   function draw(){amt.textContent=val.toLocaleString('en-US')+' IQD';drawChart();}
   function closeEdit(){ebox.hidden=true;amt.hidden=false;}
   function openEdit(){amt.hidden=true;ebox.hidden=false;inp.value=val?String(val):'';inp.focus();inp.select();}
-  var PNL=['sv','dl','mp','lv','ambn','sk','hr','pl','rm','hb'];
+  var PNL=['sv','hm','dl','mp','lv','ambn','sk','hr','pl','rm','hb'];
   function showPanel(t){
-    PNL.forEach(function(id){var e=document.getElementById(id);if(e)e.hidden=(id!==t);});
-    if(t!=='sv')closeEdit();
-    if(t==='rm')renderRems();
-    if(t==='pl')renderPlans();
-    if(t==='dl')renderDaily();
-    if(t==='sv')drawChart();
-    if(t==='mp')renderMonthly();
-    if(t==='lv')renderLoves();
-    if(t==='sk')renderSkills();
-    if(t==='hr')renderHours();
-    if(t==='hb')renderHabits();
+    var eff=t||'sv';
+    PNL.forEach(function(id){var e=document.getElementById(id);if(e)e.hidden=(id!==eff);});
+    if(eff!=='sv')closeEdit();
+    if(eff==='hm')renderHome();
+    if(eff==='rm')renderRems();
+    if(eff==='pl')renderPlans();
+    if(eff==='dl')renderDaily();
+    if(eff==='sv')drawChart();
+    if(eff==='mp')renderMonthly();
+    if(eff==='lv')renderLoves();
+    if(eff==='sk')renderSkills();
+    if(eff==='hr')renderHours();
+    if(eff==='hb')renderHabits();
     home=!t;qSync();
   }
   function save(){
@@ -472,9 +477,11 @@ html,body{height:100%;margin:0;background:#0b0b0d}
   try{enames=JSON.parse(localStorage.getItem(NKEY)||'{}')||{};}catch(_){enames={};}
   if(typeof enames!=='object'||Array.isArray(enames))enames={};
   function saveNames(){try{localStorage.setItem(NKEY,JSON.stringify(enames));}catch(_){}}
+  var dlPlan=false;
   function dsplit(items){
     var cum={};
     return items.map(function(it){
+      if(it.p)return {w:0,o:0,lim:0};
       var lim=enames[it.n]||0;
       if(!(lim>0))return {w:0,o:it.a,lim:0};
       var b=cum[it.n]||0, w=Math.max(0,Math.min(it.a,lim-b));
@@ -497,6 +504,7 @@ html,body{height:100%;margin:0;background:#0b0b0d}
     var n=document.getElementById('dlName').value.trim(), am=document.getElementById('dlSpent'), hint=document.getElementById('dlHint');
     var lim=enames[n]||0, a=num(am.value);
     am.style.color='';hint.className='mphint';hint.textContent='';
+    if(dlPlan)return;
     if(!lim)return;
     var sp=0;todayItems().forEach(function(it){if(it.n===n)sp+=it.a;});
     var rem=lim-sp;
@@ -511,9 +519,11 @@ html,body{height:100%;margin:0;background:#0b0b0d}
   function dayName(k){var p=k.split('-'),d=new Date(+p[0],+p[1]-1,+p[2]);var w='';try{w=d.toLocaleDateString('ar-IQ',{weekday:'long'})+' ';}catch(_){}return w+(+p[2])+'/'+(+p[1])+'/'+p[0];}
   function renderDaily(){
     var k=dkey(new Date()), t=log[k]||{spent:0,earned:0};
-    var its=Array.isArray(t.items)?t.items:[], sp=dsplit(its), wTot=0, oTot=0, iSum=0, lh='';
+    var its=Array.isArray(t.items)?t.items:[], sp=dsplit(its), wTot=0, oTot=0, pTot=0, iSum=0, lh='';
     its.forEach(function(it,i){
-      iSum+=it.a;wTot+=sp[i].w;oTot+=sp[i].o;
+      iSum+=it.a;
+      if(it.p){pTot+=it.a;lh+='<li><b>'+esc(it.n)+'<small>مخطط له</small></b><span class="y">-'+fmt(it.a)+'</span></li>';return;}
+      wTot+=sp[i].w;oTot+=sp[i].o;
       var am='';
       if(sp[i].lim>0){
         if(sp[i].w>0)am+='<span class="b">-'+fmt(sp[i].w)+'</span>';
@@ -524,8 +534,10 @@ html,body{height:100%;margin:0;background:#0b0b0d}
     oTot+=Math.max(0,(t.spent||0)-iSum);
     var out='';
     if(wTot>0)out+='<span class="b">-'+fmt(wTot)+'</span>';
+    if(pTot>0)out+='<span class="y">-'+fmt(pTot)+'</span>';
     if(oTot>0)out+='<span class="r">-'+fmt(oTot)+'</span>';
     document.getElementById('dlSpentOut').innerHTML=out;
+    if(dlPlan)fillPlanSel();
     document.getElementById('dlItems').innerHTML=lh;
     document.getElementById('dlItemsT').hidden=!lh;
     fillDNames();dpreview();
@@ -540,13 +552,18 @@ html,body{height:100%;margin:0;background:#0b0b0d}
   }
   function addEntry(kind){
     var inp=document.getElementById(kind==='spent'?'dlSpent':'dlEarned'), n=num(inp.value);
+    if(kind==='spent'&&dlPlan&&n&&!document.getElementById('dlPlanSel').value){var hh=document.getElementById('dlHint');hh.className='mphint r';hh.textContent='اختر المخطط أو الخطوة أولاً';return;}
     inp.value='';
     if(!n)return;
     var k=dkey(new Date()), t=log[k]||(log[k]={spent:0,earned:0});
     if(kind==='spent'){
       var dn=document.getElementById('dlName'), nm=dn.value.trim();
       if(!Array.isArray(t.items))t.items=[];
-      t.items.push({n:nm||'إنفاق',a:n});
+      if(dlPlan){
+        var sel=document.getElementById('dlPlanSel'),pf=plFind(sel.value);
+        t.items.push({n:'مخطط: '+(pf?pf.n.t:'—'),a:n,p:sel.value});
+        if(pf){if(!Array.isArray(pf.n.sp))pf.n.sp=[];pf.n.sp.push({t:Date.now(),a:n});plSave();}
+      }else t.items.push({n:nm||'إنفاق',a:n});
       dn.value='';
       t.spent+=n;val-=n;
     }else{t.earned+=n;val+=n;}
@@ -555,6 +572,21 @@ html,body{height:100%;margin:0;background:#0b0b0d}
   document.getElementById('dlSpentBtn').addEventListener('click',function(){addEntry('spent');});
   document.getElementById('dlEarnedBtn').addEventListener('click',function(){addEntry('earned');});
   document.getElementById('dlSpent').addEventListener('keydown',function(e){if(e.key==='Enter')addEntry('spent');});
+  function fillPlanSel(){
+    var sel=document.getElementById('dlPlanSel'),cur=sel.value,h='',any=false;
+    function walk(list,d){list.forEach(function(n){any=true;h+='<option value="'+n.i+'">'+new Array(d+1).join('— ')+esc(n.t)+'</option>';walk(n.s,d+1);});}
+    walk(plans.filter(function(p){return !p.fin;}),0);
+    sel.innerHTML='<option value="">'+(any?'اختر مخططاً أو خطوة…':'لا توجد مخططات، أضف من مخططاتي')+'</option>'+h;
+    if(cur&&plFind(cur))sel.value=cur;
+  }
+  document.getElementById('dlPlanToggle').addEventListener('click',function(){
+    dlPlan=!dlPlan;this.setAttribute('aria-pressed',dlPlan?'true':'false');
+    document.getElementById('dlPlanWrap').hidden=!dlPlan;
+    document.querySelector('#dl .npw').hidden=dlPlan;
+    document.getElementById('dlPick').hidden=true;
+    if(dlPlan)fillPlanSel();
+    dpreview();
+  });
   function renderCust(){
     var h='';
     Object.keys(enames).forEach(function(n,i){
@@ -1084,6 +1116,7 @@ var AMB_M=["صباحٌ جديد وصفحةٌ بيضاء، فاكتب فيها ا
   function plSave(){try{localStorage.setItem(PLK,JSON.stringify(plans));}catch(_){}}
   function planNames(){var a=[];plans.filter(function(p){return !p.fin;}).sort(function(x,y){return (y.g?1:0)-(x.g?1:0);}).forEach(function(p){a.push(p.t);});return a;}
   function plFind(id,arr){arr=arr||plans;for(var i=0;i<arr.length;i++){if(arr[i].i===id)return {n:arr[i],a:arr,x:i};var r=plFind(id,arr[i].s);if(r)return r;}return null;}
+  function plSp(n){var t=0;(n.sp||[]).forEach(function(x){t+=x.a;});n.s.forEach(function(c){t+=plSp(c);});return t;}
   function plCnt(n){var t=0,g=0;n.s.forEach(function(c){t++;if(c.st===1)g++;var r=plCnt(c);t+=r[0];g+=r[1];});return [t,g];}
   function dlab(ts){var d=new Date(ts);return d.getDate()+'/'+(d.getMonth()+1)+'/'+d.getFullYear();}
   function qa(t){return esc(t).replace(/"/g,'&quot;');}
@@ -1092,7 +1125,7 @@ var AMB_M=["صباحٌ جديد وصفحةٌ بيضاء، فاكتب فيها ا
     var h='';
     list.forEach(function(n){
       var st=n.st||0,id=n.i;
-      h+='<div class="pls" style="margin-inline-start:'+(depth*14)+'px"><button type="button" class="plm s'+st+'" data-a="mk" data-i="'+id+'"'+(ro?' disabled':'')+' aria-label="علامة الخطوة">'+(st===1?'✓':st===2?'✗':'')+'</button><span class="plt">'+esc(n.t)+'</span>';
+      h+='<div class="pls" style="margin-inline-start:'+(depth*14)+'px"><button type="button" class="plm s'+st+'" data-a="mk" data-i="'+id+'"'+(ro?' disabled':'')+' aria-label="علامة الخطوة">'+(st===1?'✓':st===2?'✗':'')+'</button><span class="plt">'+esc(n.t)+'</span>'+(plSp(n)>0?'<span class="y" style="font-size:11px">'+fmt(plSp(n))+'</span>':'');
       if(plEdit&&!ro)h+='<button type="button" class="plk" data-a="add" data-i="'+id+'">+</button><button type="button" class="plk" data-a="ren" data-i="'+id+'">✎</button><button type="button" class="plk" data-a="del" data-i="'+id+'">'+(plArm===id?'تأكيد؟':'×')+'</button>';
       h+='</div>';
       if(!ro&&plCtx&&plCtx.k!=='plan'&&plCtx.i===id)h+=plInl();
@@ -1110,7 +1143,7 @@ var AMB_M=["صباحٌ جديد وصفحةٌ بيضاء، فاكتب فيها ا
   function plCard(p){
     var cnt=plCnt(p),open=p.g||p.o,id=p.i;
     var h='<li class="plc'+(p.g?' gl':'')+'" data-i="'+id+'">'+(p.g?'<div class="pgl">الهدف الحالي · الأولوية</div>':'');
-    h+='<div class="plh"><button type="button" class="plgb'+(p.g?' on':'')+'" data-a="gl" data-i="'+id+'" aria-label="هدف">★</button><b data-a="op" data-i="'+id+'">'+esc(p.t)+(cnt[0]?'<small>'+cnt[1]+' من '+cnt[0]+' خطوات</small>':'')+'</b>';
+    h+='<div class="plh"><button type="button" class="plgb'+(p.g?' on':'')+'" data-a="gl" data-i="'+id+'" aria-label="هدف">★</button><b data-a="op" data-i="'+id+'">'+esc(p.t)+(cnt[0]?'<small>'+cnt[1]+' من '+cnt[0]+' خطوات</small>':'')+(plSp(p)>0?'<small class="y">منفق: '+fmt(plSp(p))+'</small>':'')+'</b>';
     if(plEdit)h+='<button type="button" class="plk" data-a="add" data-i="'+id+'">+ خطوة</button><button type="button" class="plk" data-a="ren" data-i="'+id+'">✎</button><button type="button" class="plk" data-a="del" data-i="'+id+'">'+(plArm===id?'تأكيد؟':'×')+'</button>';
     h+='</div>';
     h+='<div class="plst"><button type="button" data-a="dn" data-i="'+id+'">✓ تم</button><button type="button" data-a="pt" data-i="'+id+'">◐ جزئي</button><button type="button" data-a="fl" data-i="'+id+'">✗ لم يُنجز</button></div>';
@@ -1125,7 +1158,7 @@ var AMB_M=["صباحٌ جديد وصفحةٌ بيضاء، فاكتب فيها ا
   }
   function plLogCard(p){
     var ok=p.fin==='d',open=plLogOpen[p.i],id=p.i;
-    var h='<li class="plc" data-i="'+id+'"><div class="plh"><span class="plmk '+(ok?'g':'r')+'">'+(ok?'✓':'✗')+'</span><b data-a="lo" data-i="'+id+'">'+esc(p.t)+'<small>'+(ok?'تم':'لم يُنجز')+' · '+dlab(p.fe||p.c||Date.now())+(p.tk.length?' · جزئي ×'+p.tk.length:'')+'</small></b><button type="button" class="plk" data-a="rs" data-i="'+id+'">إرجاع</button>';
+    var h='<li class="plc" data-i="'+id+'"><div class="plh"><span class="plmk '+(ok?'g':'r')+'">'+(ok?'✓':'✗')+'</span><b data-a="lo" data-i="'+id+'">'+esc(p.t)+'<small>'+(ok?'تم':'لم يُنجز')+' · '+dlab(p.fe||p.c||Date.now())+(p.tk.length?' · جزئي ×'+p.tk.length:'')+(plSp(p)>0?' · منفق '+fmt(plSp(p)):'')+'</small></b><button type="button" class="plk" data-a="rs" data-i="'+id+'">إرجاع</button>';
     if(plEdit)h+='<button type="button" class="plk" data-a="del" data-i="'+id+'">'+(plArm===id?'تأكيد؟':'×')+'</button>';
     h+='</div>';
     if(open){h+=plTicks(p);h+=p.s.length?'<div class="plsb">'+plSteps(p.s,0,true)+'</div>':'<div class="plhint">لا خطوات</div>';}
@@ -1263,18 +1296,18 @@ var AMB_M=["صباحٌ جديد وصفحةٌ بيضاء، فاكتب فيها ا
   hb.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.id==='hbInp')hbSaveNew();});
   function hmf(n){return Math.round(n).toLocaleString('en-US');}
   function dayBO(t){
-    var its=Array.isArray(t.items)?t.items:[],sp=dsplit(its),b=0,o=0,sum=0;
-    its.forEach(function(it,i){sum+=it.a;b+=sp[i].w;o+=sp[i].o;});
+    var its=Array.isArray(t.items)?t.items:[],sp=dsplit(its),b=0,o=0,sum=0,pp=0;
+    its.forEach(function(it,i){sum+=it.a;if(it.p){pp+=it.a;return;}b+=sp[i].w;o+=sp[i].o;});
     o+=Math.max(0,(t.spent||0)-sum);
-    return {b:b,o:o};
+    return {b:b,o:o,p:pp};
   }
   function renderHome(){
     var el=document.getElementById('hmBody');if(!el)return;
     var now=new Date(),tk=dkey(now),mk=mkey(),pre=mk+'-';
     var th=hget(tk),tl=log[tk]||{spent:0,earned:0},tb=dayBO(tl);
-    var m={g:0,r:0,e:0,b:0,o:0};
+    var m={g:0,r:0,e:0,b:0,o:0,p:0};
     Object.keys(hlog).forEach(function(d){if(d.indexOf(pre)===0){var x=hget(d);m.g+=x.g;m.r+=x.r;}});
-    Object.keys(log).forEach(function(d){if(d.indexOf(pre)===0){var t=log[d]||{};m.e+=(t.earned||0);var s2=dayBO(t);m.b+=s2.b;m.o+=s2.o;}});
+    Object.keys(log).forEach(function(d){if(d.indexOf(pre)===0){var t=log[d]||{};m.e+=(t.earned||0);var s2=dayBO(t);m.b+=s2.b;m.o+=s2.o;m.p+=s2.p;}});
     mexp.forEach(function(e2){if(e2.m===mk)m.b+=e2.a;});
     function tm(v){return hf(v)+' س';}
     function mo(v,sg){return v>0?sg+hmf(v):'0';}
@@ -1285,6 +1318,7 @@ var AMB_M=["صباحٌ جديد وصفحةٌ بيضاء، فاكتب فيها ا
       +row('وقت مستثمر',tm(th.g),th.g>0?'g':'',tm(mg),mg>0?'g':'',1)
       +row('مكتسب',mo(tl.earned||0,'+'),(tl.earned||0)>0?'g':'',mo(m.e,'+'),m.e>0?'g':'')
       +row('إنفاق إلزامي',mo(tb.b,'-'),tb.b>0?'b':'',mo(m.b,'-'),m.b>0?'b':'')
+      +row('إنفاق مخطط له',mo(tb.p,'-'),tb.p>0?'y':'',mo(m.p,'-'),m.p>0?'y':'')
       +row('إنفاق غير إلزامي',mo(tb.o,'-'),tb.o>0?'r':'',mo(m.o,'-'),m.o>0?'r':'')
       +'</tbody></table>';
     var act=habits.filter(function(x){return !x.fin;});
@@ -1303,7 +1337,7 @@ var AMB_M=["صباحٌ جديد وصفحةٌ بيضاء، فاكتب فيها ا
       h+='</tbody></table>';
     }
     var fin=habits.length-act.length;
-    el.innerHTML=h+'<div class="dlnote">الأزرق إنفاق إلزامي (إنفاقي الشهري وما كان ضمن الحد)، والأحمر غير إلزامي · الأبيض يعني لم يُسجَّل بعد · المبالغ بالدينار IQD'+(fin?' · عادات اكتملت: '+fin:'')+'</div>';
+    el.innerHTML=h+'<div class="dlnote">الأزرق إنفاق إلزامي (ما كان ضمن الحد)، والأصفر إنفاق مخطط له (مسجّل في مخططاتي)، والأحمر غير إلزامي · الأبيض يعني لم يُسجَّل بعد · المبالغ بالدينار IQD'+(fin?' · عادات اكتملت: '+fin:'')+'</div>';
   }
   var bk=document.getElementById('hm');
   function bkMsg(t){var e=document.getElementById('bkMsg');if(e)e.textContent=t||'';}
@@ -1330,13 +1364,11 @@ var AMB_M=["صباحٌ جديد وصفحةٌ بيضاء، فاكتب فيها ا
     }
     else if(a==='cl'){box.hidden=true;bkMsg('');}
   });
-  document.addEventListener('visibilitychange',function(){if(!document.hidden&&home)renderHome();});
+  document.addEventListener('visibilitychange',function(){if(!document.hidden&&!document.getElementById('hm').hidden)renderHome();});
   var QS=["الطموح وقودٌ لا ينفد لمن يحسن إشعاله.", "من لا يحلم بالقمة يرضى بالسفح.", "اجعل حلمك أكبر من خوفك، وسترى الطريق.", "لا تطلب القليل من الدنيا وأنت قادر على الكثير.", "العظماء بدأوا بخطوةٍ لم يصفّق لها أحد.", "حلمٌ بلا عمل أمنيةٌ تتبخر عند الصباح.", "اطمح إلى ما يخيفك، فهناك يبدأ النمو.", "كل قمةٍ بدأت بقدمٍ رفضت أن تتراجع.", "من وضع هدفاً عالياً شدّ نفسه إليه.", "لا تُصغِّر أحلامك لتناسب من حولك.", "الثروة تبدأ فكرةً وتكتمل إصراراً.", "اصنع من طموحك خطة، ومن خطتك عادة.", "لا يصل إلى البعيد إلا من تحمّل طول الطريق.", "الفرصة تحب من يستعدّ لها قبل أن تأتي.", "اطلب المجد بعرق جبينك لا بانتظار الحظ.", "من ينام على حلمه يستيقظ على ندمه.", "الحلم الكبير يحتاج صبراً أكبر.", "كن جائعاً للنجاح حتى تشبع من الإنجاز.", "لا سقف لمن لم يضع لنفسه سقفاً.", "إذا ضاق الطريق فاصنع طريقاً آخر.", "النجاح لا يأتي إلى من ينتظره، بل إلى من يطارده.", "اجعل كل يوم درجةً في سلّم أحلامك.", "من أراد العلا فليدفع ثمنها سهراً وجهداً.", "لا تقارن بدايتك بنهاية غيرك.", "الإصرار يجعل المستحيل مسألة وقت.", "كل إنجازٍ عظيم كان في يومٍ ما فكرةً مجنونة.", "اكبر من ظروفك قبل أن تكبر عليك.", "اطمح بعقلك، وابنِ بيدك، وانتظر بثقتك.", "الطموح لا يعرف الإجازة.", "تعلّم من السقوط ثم اصعد أعلى.", "من عرف وجهته هان عليه السفر.", "اجعل رؤيتك أوضح من ضجيج المتشككين.", "لا يهزم الطموحَ إلا التوقف.", "اسعَ، فالأبواب تُفتح لمن يطرقها طويلاً.", "القوة الحقيقية أن تقف بعد أن تسقط مرات.", "الصلب لا يخشى النار، فهي التي تصقله.", "اشتدّ عودك بالمحن، فالأشجار القوية نمت في الرياح.", "القوي من ملك نفسه عند الغضب.", "لا تطلب حملاً أخفّ، بل ظهراً أقوى.", "الضعف يبدأ حين تقول لا أستطيع.", "القوة هدوء من يعرف قدرته.", "من هزم خوفه انتصر قبل أن يبدأ المعركة.", "الألم مدرّبٌ قاسٍ لكنه يصنع الأبطال.", "كن جبلاً لا تهزّه العواصف.", "لا ينكسر من تعلّم كيف ينحني ثم يقف.", "القوة أن تصمت وأنت قادر على الرد.", "عضلات الجسد تُبنى بالتمرين، وعضلات الروح بالصبر.", "من احتمل ما لا يُحتمل صار شيئاً لا يُهزم.", "لا تنتظر الظروف الملائمة، فالأقوياء يصنعونها.", "كل جرحٍ شفيتَ منه صار درعاً.", "الخوف يصغر كلما واجهته.", "القوة قرارٌ يُتخذ كل صباح.", "لا تكسرك الأيام إن كان قلبك من حديد.", "اصمد، فالعاصفة تمرّ والجذور تبقى.", "من لم يجرّب التعب لم يعرف طعم الانتصار.", "اجعل صمودك أعلى من صوت الشدائد.", "الاستسلام آخر ما يفعله القوي.", "لا تقِس قوتك بما ترفعه، بل بما تتحمله.", "الهيبة تصنعها الأفعال لا الصراخ.", "إذا ثقلت عليك الحياة فاشتدّ ولا تتراجع.", "الشجاع يخاف، لكنه يمضي.", "قوتك في قدرتك على البدء من جديد.", "ما لا يكسرك يصنع منك أقوى.", "اجعل جسدك قوياً وعقلك أقوى وإرادتك أقوى منهما.", "الأسد لا يلتفت إلى نباح الكلاب.", "القوة في الهدوء قبل العاصفة وبعدها.", "لا أحد يمنحك القوة، بل تنتزعها من تعبك.", "الشخصية القوية تُعرف بالمواقف لا بالأقوال.", "كن أنت، فالنسخ لا قيمة لها.", "الاحترام يُكتسب بالثبات لا بالصوت العالي.", "من عرف قيمة نفسه لم يتسوّل تقدير الآخرين.", "الشخصية مرآة قراراتك الصغيرة.", "قل كلمتك بثقة، وامضِ.", "لا تغيّر مبادئك لأن الطريق صعب.", "الهدوء شخصيةٌ لا تحتاج إلى إثبات.", "من ملك لسانه ملك هيبته.", "العظيم يتواضع عن قدرة لا عن ضعف.", "لا تجعل رأي الناس ميزان قيمتك.", "الثقة بالنفس تبدأ بوعدٍ تفي به لنفسك.", "كن صاحب كلمة، فالكلمة وجه الرجل.", "الوقار لا يُشترى، بل يُبنى بالأخلاق.", "شخصيتك ما تفعله حين لا يراك أحد.", "لا تبرّر نفسك لمن لا يريد أن يفهم.", "الجرأة أن تقول لا حين يقول الجميع نعم.", "كن حاضراً بأثرك قبل حضورك.", "الأصيل لا يحتاج إلى تقليد.", "من لم يعرف حدوده فرض عليه الناس حدوداً.", "الاتزان يمنحك سلطةً لا يمنحها المنصب.", "كن واضحاً كالشمس، وثابتاً كالصخر.", "الصدق شجاعة، والشجاعة شخصية.", "لا تمدح نفسك، ودع أعمالك تتكلم.", "من وثق بنفسه وثق به الناس.", "الشخصية الجذابة تبدأ بالاحترام وتنتهي بالأثر.", "لا تكن ظلاً لأحد وأنت قادر على أن تكون نوراً.", "القائد يُعرف في الأزمات لا في الرخاء.", "أنت لا تحتاج إذن أحد لتكون عظيماً.", "حافظ على هيبتك بعملك، وعلى قلبك بتواضعك.", "اجمع بين صلابة الرأي ولين الكلمة.", "من عرف ماذا يريد عرف كيف يتصرف.", "اصنع اسمك بعملك، ولا تنتظر أن يمنحه لك أحد."];
   for(var i=QS.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=QS[i];QS[i]=QS[j];QS[j]=t;}
   var qi=0, qel=document.getElementById('qt'), qtm=null, home=true;
   function qSync(){
-    var hmE=document.getElementById('hm');
-    if(hmE){hmE.hidden=!home;if(home)renderHome();}
     if(home){qel.textContent=QS[qi];qel.classList.add('on');}
     else{qel.classList.remove('on');}
   }
